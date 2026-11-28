@@ -34,26 +34,20 @@ PLATFORMS = {
   "ajio"     => { label: "Ajio",      header: /ajio\s*url/i },
 }.freeze
 
-def http_get(url, limit = 5)
-  raise "too many redirects" if limit.zero?
-  uri = URI(url)
-  http = Net::HTTP.new(uri.host, uri.port)
-  http.use_ssl = uri.scheme == "https"
-  http.open_timeout = 15
-  http.read_timeout = 30
-  req = Net::HTTP::Get.new(uri)
-  req["User-Agent"] = UA
-  req["Accept-Language"] = "en-IN,en;q=0.9"
-  req["Accept"] = "text/html,application/json;q=0.9,*/*;q=0.8"
-  res = http.request(req)
-  case res
-  when Net::HTTPRedirection
-    http_get(URI.join(url, res["location"]).to_s, limit - 1)
-  when Net::HTTPSuccess
-    res.body.force_encoding("UTF-8")
-  else
-    raise "HTTP #{res.code}"
-  end
+# Fetch with curl: some stores block Ruby's built-in HTTP client but accept curl.
+def http_get(url)
+  require "open3"
+  out, err, st = Open3.capture3(
+    "curl", "-sS", "-L", "--compressed", "--max-time", "40",
+    "-A", UA, "-H", "Accept-Language: en-IN,en;q=0.9",
+    "-H", "Accept: text/html,application/json;q=0.9,*/*;q=0.8",
+    "-w", "\n%{http_code}", url,
+    binmode: true
+  )
+  raise "network error: #{err.strip}" unless st.success?
+  body, _, code = out.rpartition("\n")
+  raise "HTTP #{code}" unless code.start_with?("2")
+  body.force_encoding("UTF-8")
 end
 
 # Sites sometimes answer "busy" (429/503) to cloud servers; wait and try again.
@@ -115,7 +109,20 @@ end
 def fetch_website(url)
   u = URI(url)
   handle = u.path[%r{/products/([^/?#]+)}, 1] or raise "not a product link"
-  p = shopify_catalog("#{u.scheme}://#{u.host}")[handle] or raise "product not found on site"
+  # Read the catalog once per run; if the store throttles it, read the product page instead.
+  unless @catalog_failed
+    begin
+      p = shopify_catalog("#{u.scheme}://#{u.host}")[handle]
+    rescue StandardError
+      @catalog_failed = true
+    end
+  end
+  unless p
+    html = http_get(url)
+    price = money(html[/property="og:price:amount"\s+content="([\d.,]+)"/, 1])
+    raise "price not found" unless price
+    return { price: price, mrp: nil, in_stock: true } # MRP is kept from the last catalog read
+  end
   v = p["variants"].find { |x| x["available"] } || p["variants"].first
   { price: money(v["price"]), mrp: money(v["compare_at_price"]),
     in_stock: p["variants"].any? { |x| x["available"] } }
@@ -243,7 +250,7 @@ products = rows.map do |row|
     entry = { "url" => url, "history" => before["history"] || [] }
     begin
       r = fetch_price(key, url)
-      entry.merge!("price" => r[:price], "mrp" => r[:mrp], "in_stock" => r[:in_stock],
+      entry.merge!("price" => r[:price], "mrp" => r[:mrp] || before["mrp"], "in_stock" => r[:in_stock],
                    "checked" => now, "error" => nil)
       old_p = before["price"]
       if r[:price] && old_p && r[:price] != old_p
