@@ -1,0 +1,333 @@
+<title>Urban Yog Price Watch</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: summary strip, then one card per product with a price cell per platform; cells wrap to a 2-col grid on phones. */
+:root {
+  --bg: #f7f5f6;
+  --surface: #ffffff;
+  --ink: #221b20;
+  --muted: #6f646b;
+  --line: #e6e0e3;
+  --accent: #b0346a;
+  --accent-soft: #f6e4ec;
+  --good: #1f7a4d;
+  --good-soft: #e2f3ea;
+  --bad: #b3261e;
+  --bad-soft: #fbe6e4;
+  --warn: #8a5a00;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #171215; --surface: #211a1e; --ink: #f2ecef; --muted: #a99ca3; --line: #352b31;
+    --accent: #ef7fae; --accent-soft: #3d2130; --good: #5fd39a; --good-soft: #17352a;
+    --bad: #ff8a80; --bad-soft: #3e1f1d; --warn: #e6b45c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #171215; --surface: #211a1e; --ink: #f2ecef; --muted: #a99ca3; --line: #352b31;
+  --accent: #ef7fae; --accent-soft: #3d2130; --good: #5fd39a; --good-soft: #17352a;
+  --bad: #ff8a80; --bad-soft: #3e1f1d; --warn: #e6b45c; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.5 var(--font-body);
+  font-variant-numeric: tabular-nums;
+}
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+  display: flex; flex-direction: column; gap: 24px;
+}
+header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; }
+h1 { font: 700 clamp(1.5rem, 4vw, 2rem)/1.1 var(--font-display); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 span { color: var(--accent); }
+h2 { font: 600 1.05rem/1.2 var(--font-display); margin: 0; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.updated { color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 8px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--good); flex: none; }
+.dot.stale { background: var(--warn); }
+
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.stat b { display: block; font: 600 1.6rem/1.1 var(--font-display); }
+.stat small { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.toolbar input {
+  flex: 1 1 240px; min-width: 0; font: inherit; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+}
+.toolbar input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.filters button {
+  font: 500 13px var(--font-body); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; cursor: pointer;
+}
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+.changes { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.changes ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.changes li { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.changes .when { color: var(--muted); font-size: 12px; margin-left: auto; }
+.empty { color: var(--muted); margin: 0; }
+
+.list { display: flex; flex-direction: column; gap: 14px; }
+.product { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.product-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; align-items: baseline; }
+.product-head h3 { margin: 0; font: 600 1rem/1.3 var(--font-body); min-width: 0; }
+.verdict { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; }
+.verdict.good { background: var(--good-soft); color: var(--good); }
+.verdict.bad { background: var(--bad-soft); color: var(--bad); }
+.cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.cell {
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  display: flex; flex-direction: column; gap: 2px; min-width: 0;
+  color: inherit; text-decoration: none; position: relative;
+}
+a.cell:hover { border-color: var(--muted); }
+.cell.own { background: var(--accent-soft); border-color: transparent; }
+.cell.cheapest::after {
+  content: "Lowest"; position: absolute; top: 8px; right: 8px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--good);
+}
+.cell .plat { font-size: 12px; color: var(--muted); font-weight: 500; }
+.cell .price { font: 600 1.25rem/1.2 var(--font-display); }
+.cell .meta { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 8px; }
+.cell s { color: var(--muted); }
+.up { color: var(--bad); font-weight: 600; }
+.down { color: var(--good); font-weight: 600; }
+.diff-more { color: var(--bad); }
+.diff-less { color: var(--good); }
+.err { color: var(--warn); font-size: 12px; }
+.oos { color: var(--bad); font-size: 12px; font-weight: 600; }
+.spark { width: 100%; height: 22px; margin-top: 4px; display: block; }
+.spark path.l { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.spark circle { fill: var(--accent); }
+
+footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
+footer p { margin: 0 0 6px; max-width: 70ch; }
+@media (prefers-reduced-motion: no-preference) { .cell { transition: border-color .15s; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Urban Yog <span>Price Watch</span></h1>
+      <p class="sub">Your website prices next to every marketplace, checked every hour.</p>
+    </div>
+    <div class="updated"><span class="dot" id="dot"></span><span id="updated">Loading prices…</span></div>
+  </header>
+
+  <section class="summary" id="summary" aria-label="Summary"></section>
+
+  <section class="changes" aria-labelledby="ch-h">
+    <h2 id="ch-h">Price changes in the last 7 days</h2>
+    <ul id="changes"></ul>
+  </section>
+
+  <div class="toolbar">
+    <label for="q" hidden>Search products</label>
+    <input id="q" type="search" placeholder="Search products…" autocomplete="off">
+    <div class="filters" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="undercut">Cheaper elsewhere</button>
+      <button type="button" data-f="changed">Changed this week</button>
+    </div>
+  </div>
+
+  <section class="list" id="list" aria-label="Products"></section>
+
+  <footer>
+    <p>Prices come from the public product pages listed in your product sheet. To track a new product or platform, add a row or a column (for example “Meesho URL”) to the sheet. The next hourly check picks it up.</p>
+    <p>Prices are in ₹. “Lowest” marks the cheapest place to buy each product. A difference such as +₹100 is measured against your website price.</p>
+  </footer>
+</div>
+
+<script id="embedded" type="application/json">null</script>
+<script>
+(function () {
+  var state = { data: null, q: "", f: "all" };
+  var WEEK = 7 * 24 * 3600 * 1000;
+  var ORDER = ["website", "amazon", "flipkart", "meesho", "myntra", "jiomart", "nykaa", "ajio"];
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function rupee(n) { return n == null ? "–" : "₹" + Number(n).toLocaleString("en-IN"); }
+  function ago(iso) {
+    if (!iso) return "";
+    var m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 1) return "just now";
+    if (m < 60) return m + " min ago";
+    var h = Math.round(m / 60);
+    if (h < 48) return h + " h ago";
+    return Math.round(h / 24) + " days ago";
+  }
+  function ist(iso) {
+    return new Date(iso).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+  }
+  function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : null; }
+
+  function analyse(p) {
+    var keys = ORDER.filter(function (k) { return p.listings[k]; });
+    var priced = keys.filter(function (k) { return p.listings[k].price != null && p.listings[k].in_stock !== false; });
+    var min = Math.min.apply(null, priced.map(function (k) { return p.listings[k].price; }));
+    var own = p.listings.website && p.listings.website.price;
+    var undercut = priced.filter(function (k) { return k !== "website" && own != null && p.listings[k].price < own; });
+    var changed = keys.some(function (k) { var c = p.listings[k].changed; return c && Date.now() - new Date(c) < WEEK; });
+    return { keys: keys, min: priced.length ? min : null, own: own, undercut: undercut, changed: changed };
+  }
+
+  function spark(hist) {
+    if (!hist || hist.length < 2) return null;
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", "spark"); svg.setAttribute("viewBox", "0 0 100 22");
+    svg.setAttribute("preserveAspectRatio", "none"); svg.setAttribute("aria-hidden", "true");
+    var ps = hist.map(function (h) { return h.p; });
+    var lo = Math.min.apply(null, ps), hi = Math.max.apply(null, ps), span = hi - lo || 1;
+    var pts = ps.map(function (v, i) { return [i * 100 / (ps.length - 1), 19 - (v - lo) / span * 16]; });
+    var d = pts.map(function (q, i) { return (i ? "L" : "M") + q[0].toFixed(1) + " " + q[1].toFixed(1); }).join(" ");
+    var path = document.createElementNS(ns, "path"); path.setAttribute("class", "l"); path.setAttribute("d", d);
+    path.setAttribute("vector-effect", "non-scaling-stroke");
+    var last = pts[pts.length - 1];
+    var c = document.createElementNS(ns, "circle"); c.setAttribute("cx", last[0]); c.setAttribute("cy", last[1]); c.setAttribute("r", 2);
+    svg.appendChild(path); svg.appendChild(c);
+    return svg;
+  }
+
+  function renderSummary(d, rows) {
+    var box = document.getElementById("summary"); box.textContent = "";
+    var listings = 0, under = 0, changed = 0, errors = 0;
+    rows.forEach(function (r) {
+      listings += r.a.keys.length;
+      if (r.a.undercut.length) under++;
+      if (r.a.changed) changed++;
+      r.a.keys.forEach(function (k) { if (r.p.listings[k].error) errors++; });
+    });
+    [[rows.length, "Products tracked"], [listings, "Listings checked"], [under, "Cheaper elsewhere than your site"], [changed, "Changed this week"]]
+      .forEach(function (s) { var t = el("div", "stat"); t.appendChild(el("b", null, s[0])); t.appendChild(el("small", null, s[1])); box.appendChild(t); });
+    if (errors) { var t = el("div", "stat"); t.appendChild(el("b", null, errors)); t.appendChild(el("small", null, "Listings that failed last check")); box.appendChild(t); }
+  }
+
+  function renderChanges(d) {
+    var ul = document.getElementById("changes"); ul.textContent = "";
+    var items = [];
+    d.products.forEach(function (p) {
+      Object.keys(p.listings).forEach(function (k) {
+        var l = p.listings[k];
+        if (l.changed && l.previous_price != null && Date.now() - new Date(l.changed) < WEEK)
+          items.push({ p: p.name, k: k, l: l });
+      });
+    });
+    items.sort(function (a, b) { return new Date(b.l.changed) - new Date(a.l.changed); });
+    if (!items.length) { ul.appendChild(el("li", "empty", "No price changes yet. Changes appear here, and you get an email for each one.")); return; }
+    items.slice(0, 15).forEach(function (it) {
+      var li = el("li");
+      var up = it.l.price > it.l.previous_price;
+      li.appendChild(el("span", up ? "up" : "down", up ? "▲ Up" : "▼ Down"));
+      li.appendChild(el("strong", null, it.p));
+      li.appendChild(el("span", null, (d.platforms[it.k] || it.k) + ": " + rupee(it.l.previous_price) + " → " + rupee(it.l.price)));
+      li.appendChild(el("span", "when", ist(it.l.changed)));
+      ul.appendChild(li);
+    });
+  }
+
+  function renderList(d, rows) {
+    var list = document.getElementById("list"); list.textContent = "";
+    var q = state.q.toLowerCase();
+    var shown = rows.filter(function (r) {
+      if (q && r.p.name.toLowerCase().indexOf(q) < 0) return false;
+      if (state.f === "undercut") return r.a.undercut.length > 0;
+      if (state.f === "changed") return r.a.changed;
+      return true;
+    });
+    if (!shown.length) { list.appendChild(el("p", "empty", "No products match. Clear the search or pick another filter.")); return; }
+    shown.forEach(function (r) {
+      var p = r.p, a = r.a;
+      var card = el("article", "product");
+      var head = el("div", "product-head");
+      head.appendChild(el("h3", null, p.name));
+      if (a.own != null && a.undercut.length)
+        head.appendChild(el("span", "verdict bad", "Cheaper on " + a.undercut.map(function (k) { return d.platforms[k]; }).join(", ")));
+      else if (a.own != null && a.keys.length > 1)
+        head.appendChild(el("span", "verdict good", "Your site is lowest"));
+      card.appendChild(head);
+      var cells = el("div", "cells");
+      a.keys.forEach(function (k) {
+        var l = p.listings[k];
+        var href = safeUrl(l.url);
+        var c = el(href ? "a" : "div", "cell" + (k === "website" ? " own" : "") + (l.price != null && l.price === a.min && a.keys.length > 1 ? " cheapest" : ""));
+        if (href) { c.href = href; c.target = "_blank"; c.rel = "noopener"; c.title = "Open listing on " + (d.platforms[k] || k); }
+        c.appendChild(el("span", "plat", k === "website" ? "Your website" : (d.platforms[k] || k)));
+        c.appendChild(el("span", "price", rupee(l.price)));
+        var meta = el("span", "meta");
+        if (l.mrp && l.mrp > l.price) {
+          var s = el("s", null, rupee(l.mrp)); meta.appendChild(s);
+          meta.appendChild(el("span", null, Math.round((1 - l.price / l.mrp) * 100) + "% off"));
+        }
+        if (k !== "website" && a.own != null && l.price != null && l.price !== a.own) {
+          var diff = l.price - a.own;
+          meta.appendChild(el("span", diff > 0 ? "diff-more" : "diff-less", (diff > 0 ? "+" : "−") + rupee(Math.abs(diff)) + " vs site"));
+        }
+        if (l.changed && l.previous_price != null && Date.now() - new Date(l.changed) < WEEK) {
+          var up = l.price > l.previous_price;
+          meta.appendChild(el("span", up ? "up" : "down", (up ? "▲ " : "▼ ") + "was " + rupee(l.previous_price)));
+        }
+        if (meta.childNodes.length) c.appendChild(meta);
+        if (l.in_stock === false) c.appendChild(el("span", "oos", "Out of stock"));
+        if (l.error) c.appendChild(el("span", "err", "Last check failed. Showing price from " + ago(l.checked) + "."));
+        var sp = spark(l.history); if (sp) c.appendChild(sp);
+        cells.appendChild(c);
+      });
+      card.appendChild(cells);
+      list.appendChild(card);
+    });
+  }
+
+  function render() {
+    var d = state.data; if (!d) return;
+    var rows = d.products.map(function (p) { return { p: p, a: analyse(p) }; });
+    var age = Date.now() - new Date(d.updated);
+    document.getElementById("dot").classList.toggle("stale", age > 3 * 3600 * 1000);
+    document.getElementById("updated").textContent = "Last checked " + ist(d.updated) + " IST (" + ago(d.updated) + ")";
+    renderSummary(d, rows); renderChanges(d); renderList(d, rows);
+  }
+
+  document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+  Array.prototype.forEach.call(document.querySelectorAll(".filters button"), function (b) {
+    b.addEventListener("click", function () {
+      state.f = b.dataset.f;
+      document.querySelectorAll(".filters button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      render();
+    });
+  });
+
+  function load() {
+    fetch("data.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { state.data = d; render(); })
+      .catch(function () {
+        try { var e = JSON.parse(document.getElementById("embedded").textContent); if (e) { state.data = e; render(); return; } } catch (x) {}
+        if (!state.data) document.getElementById("updated").textContent = "Couldn't load prices. Refresh the page to try again.";
+      });
+  }
+  load();
+  setInterval(load, 10 * 60 * 1000);
+  setInterval(render, 60 * 1000);
+})();
+</script>

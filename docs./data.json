@@ -1,0 +1,635 @@
+{
+  "updated": "2026-11-28T06:52:10Z",
+  "platforms": {
+    "website": "Urban Yog",
+    "amazon": "Amazon",
+    "flipkart": "Flipkart",
+    "meesho": "Meesho",
+    "myntra": "Myntra",
+    "jiomart": "JioMart",
+    "nykaa": "Nykaa",
+    "ajio": "Ajio"
+  },
+  "products": [
+    {
+      "name": "Urban Yog 7 in 1 Women Trimmer",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/7-in-1-trimmer-for-women-face-body-bikini-underarm-urban-yog",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 1399
+            }
+          ],
+          "price": 1399,
+          "mrp": 1999,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0G148FK9D",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 1499
+            }
+          ],
+          "price": 1499,
+          "mrp": 1999,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-7-in-1-women-trimmer-face-body-bikini-grooming-rechargeable-waterproof-100-min-runtime-4-length-settings/p/itmd5fba9c3315f0?pid=TMRHHP9ZTH5KQDH9",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 1499
+            }
+          ],
+          "price": 1499,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Electric Facial Hair Remover For Women",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-facial-hair-remover-for-women",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 849
+            }
+          ],
+          "price": 849,
+          "mrp": 1499,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0DGTZDSPS",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 899
+            }
+          ],
+          "price": 899,
+          "mrp": 1499,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-facial-hair-remover-women-painless-epilator-silky-smooth-skin-cordless/p/itmc6ddabdc40205?pid=EPRHFJH5NNGQRP25",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 899
+            }
+          ],
+          "price": 899,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban yog Fuzz Off Mini Body Trimmer",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-fuzz-off-mini-body-trimmer",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 849
+            }
+          ],
+          "price": 849,
+          "mrp": 1199,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0GRGPP4LB",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 999
+            }
+          ],
+          "price": 999,
+          "mrp": 1199,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Liposoluble Facial Wax Strips",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-liposoluble-facial-wax-strips",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 279
+            }
+          ],
+          "price": 279,
+          "mrp": 449,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0DTKGHSYV",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 299
+            }
+          ],
+          "price": 299,
+          "mrp": 349,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-liposoluble-facial-wax-strips-women-gentle-hair-removal/p/itm9d41c0232bd64?pid=HRMHFJZF9CYPQMNJ",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 329
+            }
+          ],
+          "price": 329,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Liposoluble Facial Wax Strips (Pack Of 2)",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-liposoluble-facial-wax-strips-pack-of-2",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 449
+            }
+          ],
+          "price": 449,
+          "mrp": 699,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0DX76QKR7",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 499
+            }
+          ],
+          "price": 499,
+          "mrp": 555,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-iposoluble-facial-wax-strips-women-gentle-hair-removal/p/itma4dc444ccb5f7?pid=HRMH9H83PWUVFG7Y",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 499
+            }
+          ],
+          "price": 499,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Brazilian Face Wax 100 gm",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-brazilian-face-wax-100-gm",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 324
+            }
+          ],
+          "price": 324,
+          "mrp": 449,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0DC6VP1ZB",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 347
+            }
+          ],
+          "price": 347,
+          "mrp": 450,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-hair-removal-brazilian-wax-face-eyebrow-back-bikini-area-lips-arms/p/itm298e0c7a67456?pid=HRMH3HHXFYXRDGJG",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 349
+            }
+          ],
+          "price": 349,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Brazilian Face Wax 100 gm (pack of 2)",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-brazilian-face-wax-100-gm-pack-of-2",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 549
+            }
+          ],
+          "price": 549,
+          "mrp": 900,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0DX2B8MWW",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 649
+            }
+          ],
+          "price": 649,
+          "mrp": 900,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-hair-removal-wax-liposoluble-brazilian-face-upperlips-pack-2/p/itm34538a3cb7ff6?pid=HRMHAYZUHZBCESZY",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 649
+            }
+          ],
+          "price": 649,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Callus Remover",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-callus-remover",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 799
+            }
+          ],
+          "price": 799,
+          "mrp": 1499,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0DGTXYJLJ",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 899
+            }
+          ],
+          "price": 899,
+          "mrp": 1499,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-electric-callus-remover-foot-scrubber-3-roller-heads-usb-c-rechargeable/p/itm56659395f078e?pid=FFLH4UFTDHF5BPHF",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 999
+            }
+          ],
+          "price": 999,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Hair Removal Spray 200ml",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-hair-removal-spray-200-ml",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 449
+            }
+          ],
+          "price": 449,
+          "mrp": 850,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0B3RYSVD4",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 499
+            }
+          ],
+          "price": 499,
+          "mrp": 850,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-hair-removal-cream-women-body-hands-legs-under-arms-spray/p/itmb23d72ff5eb80?pid=HRMGHBUD8GUPR9FZ",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 524
+            }
+          ],
+          "price": 524,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog Hair Removal Spray 200ml (pack of 2)",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-hair-removal-spray-200ml-pack-of-2",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 699
+            }
+          ],
+          "price": 699,
+          "mrp": 1700,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0CM6JXNRM",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 799
+            }
+          ],
+          "price": 799,
+          "mrp": 1700,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-hair-removal-cream-spray/p/itm9d293b96e3943?pid=HRMGNC443CYTFSTP",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 799
+            }
+          ],
+          "price": 799,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urban Yog - Berry Smooth Wax Strips (Pack of 20)",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urban-yog-berry-smooth-wax-strips-pack-of-20",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 239
+            }
+          ],
+          "price": 239,
+          "mrp": 449,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0GL2N189P",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 299
+            }
+          ],
+          "price": 299,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-berry-smooth-full-body-waxing-strips-blueberry-extract-argan-oil/p/itm7fe13f45b4d90?pid=HRMHKBN7ZSPXXAQY",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 279
+            }
+          ],
+          "price": 279,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    },
+    {
+      "name": "Urbanyog Roll-on wax heater kit 460gm",
+      "listings": {
+        "website": {
+          "url": "https://urbanyog.com/products/urbanyog-roll-on-wax-heater-kit-460gm",
+          "history": [
+            {
+              "t": "2026-11-28T06:52:10Z",
+              "p": 1289
+            }
+          ],
+          "price": 1289,
+          "mrp": 1499,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "amazon": {
+          "url": "https://www.amazon.in/dp/B0FW53BD9Q",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 1399
+            }
+          ],
+          "price": 1399,
+          "mrp": 1499,
+          "in_stock": false,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        },
+        "flipkart": {
+          "url": "https://www.flipkart.com/urbanyog-roll-on-wax-heater-kit-women-machine-easy-mess-free-hair-removal-home/p/itm9a68636fd10b0?pid=HRMHGXHUMTP9SKJ3",
+          "history": [
+            {
+              "t": "2026-11-28T06:50:31Z",
+              "p": 1399
+            }
+          ],
+          "price": 1399,
+          "mrp": null,
+          "in_stock": true,
+          "checked": "2026-11-28T06:52:10Z",
+          "error": null,
+          "changed": null,
+          "previous_price": null
+        }
+      }
+    }
+  ]
+}
