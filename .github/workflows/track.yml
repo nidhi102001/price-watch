@@ -21,7 +21,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
@@ -40,13 +40,14 @@ jobs:
           git config user.email "price-tracker-bot@users.noreply.github.com"
           git add docs/data.json
           git diff --cached --quiet || git commit -m "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --quiet origin main || true
           git push
       - name: Build dashboard site
         run: |
           mkdir -p _site
           { echo '<!doctype html><html lang="en"><head>'; cat docs/index.html; echo '</html>'; } > _site/index.html
           cp docs/data.json _site/data.json
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deploy
