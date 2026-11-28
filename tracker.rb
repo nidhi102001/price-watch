@@ -15,7 +15,7 @@ require "json"
 require "csv"
 require "time"
 
-SHEET_ID = ENV.fetch("SHEET_ID", "1YeBHfPhI035LQnUNbi8CJZpmsdHVoQdvP-6u7Pu2X7Q")
+SHEET_ID = ENV["SHEET_ID"].to_s.strip.empty? ? "1YeBHfPhI035LQnUNbi8CJZpmsdHVoQdvP-6u7Pu2X7Q" : ENV["SHEET_ID"].strip
 DATA_FILE = File.join(__dir__, "docs", "data.json")
 HISTORY_LIMIT = 24 * 30 # keep ~30 days of hourly points
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 " \
@@ -53,6 +53,19 @@ def http_get(url, limit = 5)
     res.body.force_encoding("UTF-8")
   else
     raise "HTTP #{res.code}"
+  end
+end
+
+# Sites sometimes answer "busy" (429/503) to cloud servers; wait and try again.
+def fetch_with_retry(attempts = 4)
+  tries = 0
+  begin
+    tries += 1
+    yield
+  rescue StandardError => e
+    raise unless tries < attempts && e.message =~ /HTTP (429|503|500|502)|captcha|timed? ?out|reset/i
+    sleep(5 * tries + rand(5))
+    retry
   end
 end
 
@@ -162,6 +175,10 @@ def fetch_generic(url)
 end
 
 def fetch_price(platform, url)
+  fetch_with_retry { fetch_price_once(platform, url) }
+end
+
+def fetch_price_once(platform, url)
   case platform
   when "website"  then fetch_website(url)
   when "amazon"   then fetch_amazon(url)
@@ -250,7 +267,7 @@ products = rows.map do |row|
       puts "  #{key}: ERROR #{e.message}"
     end
     listings[key] = entry
-    sleep 1.5
+    sleep(key == "amazon" ? 4 + rand(4) : 1.5)
   end
   { "name" => name, "listings" => listings }
 end.compact
