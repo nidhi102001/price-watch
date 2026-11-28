@@ -29,7 +29,6 @@ jobs:
         run: gem install net-smtp csv --no-document
       - name: Check prices and email changes
         env:
-          SHEET_ID: ${{ vars.SHEET_ID }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           ALERT_TO: ${{ secrets.ALERT_TO }}
