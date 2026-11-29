@@ -8,6 +8,8 @@
 #   SMTP_USER       Gmail address that sends alerts
 #   SMTP_PASSWORD   Gmail app password
 #   ALERT_TO        address that receives alerts (defaults to SMTP_USER)
+#   SPAPI_CLIENT_ID / SPAPI_CLIENT_SECRET / SPAPI_REFRESH_TOKEN
+#                   Amazon Seller Central app keys (optional, makes Amazon reliable)
 
 require "net/http"
 require "uri"
@@ -72,7 +74,7 @@ end
 # Strip tracking junk so links stay short and stable.
 def clean_url(url, platform)
   url = url.to_s.strip
-  return nil if url.empty?
+  return nil unless url =~ %r{\Ahttps?://}i # "-", "NA", blank = not sold there
   case platform
   when "amazon"
     asin = url[%r{/(?:dp|gp/product)/([A-Z0-9]{10})}, 1]
@@ -128,7 +130,70 @@ def fetch_website(url)
     in_stock: p["variants"].any? { |x| x["available"] } }
 end
 
+# --- Amazon Selling Partner API (official seller API) --------------------------
+# Used when these secrets exist; otherwise the tracker reads the public page.
+#   SPAPI_CLIENT_ID, SPAPI_CLIENT_SECRET, SPAPI_REFRESH_TOKEN
+SPAPI_HOST = "https://sellingpartnerapi-eu.amazon.com" # India is served by the EU region
+AMAZON_IN_MARKETPLACE = "A21TJRUUN4KGV"
+
+def spapi_enabled?
+  %w[SPAPI_CLIENT_ID SPAPI_CLIENT_SECRET SPAPI_REFRESH_TOKEN].all? { |k| !ENV[k].to_s.strip.empty? }
+end
+
+def spapi_token
+  return @spapi_token if @spapi_token && Time.now < @spapi_token_expiry
+  res = Net::HTTP.post_form(URI("https://api.amazon.com/auth/o2/token"),
+    "grant_type" => "refresh_token",
+    "refresh_token" => ENV["SPAPI_REFRESH_TOKEN"].strip,
+    "client_id" => ENV["SPAPI_CLIENT_ID"].strip,
+    "client_secret" => ENV["SPAPI_CLIENT_SECRET"].strip)
+  body = JSON.parse(res.body) rescue {}
+  raise "Amazon API login failed: #{body['error_description'] || res.code}" unless res.is_a?(Net::HTTPSuccess)
+  @spapi_token_expiry = Time.now + body["expires_in"].to_i - 120
+  @spapi_token = body["access_token"]
+end
+
+def spapi_get(path, params)
+  uri = URI(SPAPI_HOST + path)
+  uri.query = URI.encode_www_form(params)
+  req = Net::HTTP::Get.new(uri)
+  req["x-amz-access-token"] = spapi_token
+  req["user-agent"] = "UrbanYogPriceWatch/1.0 (Language=Ruby)"
+  res = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 15, read_timeout: 30) { |h| h.request(req) }
+  raise "HTTP #{res.code}" if res.code == "429" || res.code.start_with?("5")
+  body = JSON.parse(res.body) rescue {}
+  unless res.is_a?(Net::HTTPSuccess)
+    msg = Array(body["errors"]).map { |e| e["message"] }.join("; ")
+    raise "Amazon API: #{msg.empty? ? res.code : msg}"
+  end
+  body
+end
+
+# Price a shopper sees: the Buy Box price, else the lowest new offer.
+def fetch_amazon_api(asin)
+  sleep 2.2 # the pricing API allows about one call every 2 seconds
+  p = spapi_get("/products/pricing/v0/items/#{asin}/offers",
+                "MarketplaceId" => AMAZON_IN_MARKETPLACE, "ItemCondition" => "New")["payload"] || {}
+  s = p["Summary"] || {}
+  pick = ->(list) { Array(list).find { |x| x["condition"].to_s.casecmp?("new") } || Array(list).first }
+  bb = pick.(s["BuyBoxPrices"])
+  low = pick.(s["LowestPrices"])
+  src = bb || low
+  price = src && money((src["ListingPrice"] || src["LandedPrice"] || {})["Amount"])
+  offers = s["TotalOfferCount"].to_i
+  raise "no offer data from Amazon API" if price.nil? && offers.positive?
+  mrp = money((s["ListPrice"] || {})["Amount"])
+  { price: price, mrp: mrp, in_stock: offers.positive? }
+end
+
 def fetch_amazon(url)
+  if spapi_enabled? && (asin = url[%r{/dp/([A-Z0-9]{10})}, 1])
+    begin
+      return fetch_with_retry(3) { fetch_amazon_api(asin) }
+    rescue StandardError => e
+      warn "  Amazon API failed (#{e.message}), trying the product page"
+    end
+  end
   html = http_get(url)
   raise "blocked (captcha)" if html.include?("validateCaptcha") || html.include?("Robot Check")
   # The main buy-box price lives in the core price block.
@@ -240,6 +305,8 @@ alerts = 0
 products = rows.map do |row|
   name = row[rows.headers.first].to_s.strip
   next if name.empty?
+  # The same product listed twice in the sheet is checked once.
+  (@seen ||= {})[name.downcase] ? (puts("#{name} (repeated row, skipped)"); next) : (@seen[name.downcase] = true)
   puts name
   prev = old_by_name[name] || {}
   listings = {}
