@@ -60,7 +60,7 @@ def fetch_with_retry(attempts = 4)
     yield
   rescue StandardError => e
     raise unless tries < attempts && e.message =~ /HTTP (429|503|500|502)|captcha|timed? ?out|reset/i
-    sleep(5 * tries + rand(5))
+    sleep(3 * tries + rand(3))
     retry
   end
 end
@@ -247,7 +247,8 @@ def fetch_generic(url)
 end
 
 def fetch_price(platform, url)
-  fetch_with_retry { fetch_price_once(platform, url) }
+  # Amazon page reads get one retry only, so a run stays well under an hour.
+  fetch_with_retry(platform == "amazon" ? 2 : 3) { fetch_price_once(platform, url) }
 end
 
 def fetch_price_once(platform, url)
@@ -341,7 +342,7 @@ products = rows.map do |row|
       puts "  #{key}: ERROR #{e.message}"
     end
     listings[key] = entry
-    sleep(key == "amazon" ? 4 + rand(4) : 1.5)
+    sleep(key == "amazon" ? 3 + rand(3) : (key == "website" ? 0.3 : 1))
   end
   { "name" => name, "listings" => listings }
 end.compact
