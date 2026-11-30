@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:01:20Z",
+  "updated": "2026-11-30T14:01:23Z",
   "platforms": {
     "website": "Urban Yog",
     "amazon": "Amazon",
@@ -25,7 +25,7 @@
           "price": 1399,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -42,9 +42,9 @@
           "mrp": 1999,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-7-in-1-women-trimmer-face-body-bikini-grooming-rechargeable-waterproof-100-min-runtime-4-length-settings/p/itmd5fba9c3315f0?pid=TMRHHP9ZTH5KQDH9",
@@ -66,9 +66,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": "2026-11-29T21:41:02Z",
-          "previous_price": 1498
+          "previous_price": 1498,
+          "error": "HTTP 429"
         }
       }
     },
@@ -86,7 +86,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -103,9 +103,9 @@
           "mrp": 1499,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-facial-hair-remover-women-painless-epilator-silky-smooth-skin-cordless/p/itmc6ddabdc40205?pid=EPRHFJH5NNGQRP25",
@@ -119,9 +119,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -139,7 +139,7 @@
           "price": 849,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -172,9 +172,9 @@
           "mrp": null,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -192,7 +192,7 @@
           "price": 279,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -209,9 +209,9 @@
           "mrp": 349,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-liposoluble-facial-wax-strips-women-gentle-hair-removal/p/itm9d41c0232bd64?pid=HRMHFJZF9CYPQMNJ",
@@ -225,9 +225,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -245,7 +245,7 @@
           "price": 449,
           "mrp": 699,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -262,9 +262,9 @@
           "mrp": 555,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-iposoluble-facial-wax-strips-women-gentle-hair-removal/p/itma4dc444ccb5f7?pid=HRMH9H83PWUVFG7Y",
@@ -278,9 +278,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -298,7 +298,7 @@
           "price": 324,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -315,9 +315,9 @@
           "mrp": 450,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-hair-removal-brazilian-wax-face-eyebrow-back-bikini-area-lips-arms/p/itm298e0c7a67456?pid=HRMH3HHXFYXRDGJG",
@@ -331,9 +331,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -351,7 +351,7 @@
           "price": 549,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -368,9 +368,9 @@
           "mrp": 900,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-hair-removal-wax-liposoluble-brazilian-face-upperlips-pack-2/p/itm34538a3cb7ff6?pid=HRMHAYZUHZBCESZY",
@@ -384,9 +384,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -408,7 +408,7 @@
           "price": 789,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": "2026-11-28T08:39:25Z",
           "previous_price": 799
@@ -425,9 +425,9 @@
           "mrp": 1499,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-electric-callus-remover-foot-scrubber-3-roller-heads-usb-c-rechargeable/p/itm56659395f078e?pid=FFLH4UFTDHF5BPHF",
@@ -441,9 +441,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -461,7 +461,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -478,9 +478,9 @@
           "mrp": 850,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-hair-removal-cream-women-body-hands-legs-under-arms-spray/p/itmb23d72ff5eb80?pid=HRMGHBUD8GUPR9FZ",
@@ -502,9 +502,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": "2026-11-30T12:01:26Z",
-          "previous_price": 527
+          "previous_price": 527,
+          "error": "HTTP 429"
         }
       }
     },
@@ -522,7 +522,7 @@
           "price": 699,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -538,7 +538,7 @@
           "price": 799,
           "mrp": 1700,
           "in_stock": false,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -555,9 +555,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -575,7 +575,7 @@
           "price": 239,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -592,9 +592,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-berry-smooth-full-body-waxing-strips-blueberry-extract-argan-oil/p/itm7fe13f45b4d90?pid=HRMHKBN7ZSPXXAQY",
@@ -608,9 +608,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -628,7 +628,7 @@
           "price": 1289,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -645,9 +645,9 @@
           "mrp": 1499,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-roll-on-wax-heater-kit-women-machine-easy-mess-free-hair-removal-home/p/itm9a68636fd10b0?pid=HRMHGXHUMTP9SKJ3",
@@ -661,9 +661,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -681,7 +681,7 @@
           "price": 559,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -698,9 +698,9 @@
           "mrp": 899,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-brazilian-wax-liposoluble-stripless-wax-body-bikini-arms-lips-face/p/itmdd6a56f78ce19?pid=HRMH7UQ37BJXWZNG",
@@ -714,9 +714,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -734,7 +734,7 @@
           "price": 349,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -751,9 +751,9 @@
           "mrp": 549,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-brazilian-wax-liposoluble-stripless-body-bikini-arms-lips-face/p/itmcd286789b7aa7?pid=HRMH7TTYTEPPKCGS",
@@ -767,9 +767,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -787,7 +787,7 @@
           "price": 2799,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -804,9 +804,9 @@
           "mrp": 3499,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-auto-electric-bath-brush-women-5-head-waterproof-body-scrubber/p/itm5b5a26f4cedaf?pid=BBSHGXZGZRYHB7AH",
@@ -820,9 +820,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -840,7 +840,7 @@
           "price": 399,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -856,7 +856,7 @@
           "price": 499,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -873,9 +873,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -893,7 +893,7 @@
           "price": 399,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -926,9 +926,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -946,7 +946,7 @@
           "price": 299,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -963,9 +963,9 @@
           "mrp": 349,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-dew-right-face-gel-moisturiser-hyaluronic-acid-probiotics-ceramides/p/itm9879517c236c9?pid=MSCHZ9FAMMPJETHR",
@@ -979,9 +979,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -999,7 +999,7 @@
           "price": 359,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1016,9 +1016,9 @@
           "mrp": 449,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-retin-all-night-ceramide-retinol-gel-moisturiser-all-skin-types-pm-care/p/itm9fd5731ff8fa3?pid=MSCHZAF2DPCB64GT",
@@ -1032,9 +1032,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1052,7 +1052,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1068,7 +1068,7 @@
           "price": 349,
           "mrp": 399,
           "in_stock": false,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1085,9 +1085,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1105,7 +1105,7 @@
           "price": 329,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1122,9 +1122,9 @@
           "mrp": null,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         }
       }
     },
@@ -1142,7 +1142,7 @@
           "price": 649,
           "mrp": 798,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1158,7 +1158,7 @@
           "price": 799,
           "mrp": 1399,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1179,7 +1179,7 @@
           "price": 219,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1199,7 +1199,7 @@
           "price": 255,
           "mrp": 349,
           "in_stock": false,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": "2026-11-30T07:07:57Z",
           "previous_price": 249
@@ -1216,9 +1216,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1236,7 +1236,7 @@
           "price": 179,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1253,9 +1253,9 @@
           "mrp": 250,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         }
       }
     },
@@ -1273,7 +1273,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1290,9 +1290,9 @@
           "mrp": 850,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-hair-removal-cream-spray-aloevera-spray/p/itm325f81fd084a9?pid=HRMHFKZ99GZJAUBH",
@@ -1314,9 +1314,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": "2026-11-30T12:01:26Z",
-          "previous_price": 527
+          "previous_price": 527,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1334,7 +1334,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1350,7 +1350,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": false,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1375,9 +1375,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": "2026-11-30T12:01:26Z",
-          "previous_price": 527
+          "previous_price": 527,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1395,7 +1395,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1416,9 +1416,9 @@
           "mrp": 399,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": "2026-11-30T07:07:57Z",
-          "previous_price": 345
+          "previous_price": 345,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-perfume-body-lotion-niacinamide-cocoa-shea-butter-men-women/p/itm11a03b23d2192?pid=MSCHZ4HKKSYFZYG3",
@@ -1432,9 +1432,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1452,7 +1452,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1468,7 +1468,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1485,9 +1485,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1505,7 +1505,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1538,9 +1538,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1558,7 +1558,7 @@
           "price": 139,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1575,9 +1575,9 @@
           "mrp": null,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-one-melon-sunscreen-wipes-spf15-cooling-makeup-remover-travel-friendly/p/itm74d1c81924032?pid=FLTHMFXFWWGUZKJS",
@@ -1591,9 +1591,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1611,7 +1611,7 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-11-30T13:01:20Z",
+          "checked": "2026-11-30T14:01:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1628,9 +1628,9 @@
           "mrp": 120,
           "in_stock": false,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 503"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-pimple-patches-salicylic-acid-12-dots-3-sizes-clear-skin-acne-care/p/itm34c3097ef2436?pid=KMTHN3ZXE9PXXYCK",
@@ -1644,9 +1644,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-11-30T13:01:20Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     }
