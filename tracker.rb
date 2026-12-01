@@ -7,7 +7,7 @@
 #   SHEET_ID        Google Sheet id (sheet must be "anyone with link can view")
 #   SMTP_USER       Gmail address that sends alerts
 #   SMTP_PASSWORD   Gmail app password
-#   ALERT_TO        address that receives alerts (defaults to SMTP_USER)
+#   ALERT_TO        address(es) that receive alerts, comma-separated (defaults to SMTP_USER)
 #   SPAPI_CLIENT_ID / SPAPI_CLIENT_SECRET / SPAPI_REFRESH_TOKEN
 #                   Amazon Seller Central app keys (optional, makes Amazon reliable)
 
@@ -315,7 +315,9 @@ def send_alert(product, label, old_p, new_p, url)
   pass = ENV["SMTP_PASSWORD"]
   return puts("  (email not configured, skipping alert)") if user.to_s.empty? || pass.to_s.empty?
   require "net/smtp"
-  to = ENV["ALERT_TO"].to_s.empty? ? user : ENV["ALERT_TO"]
+  # ALERT_TO can hold several addresses separated by commas.
+  to = ENV["ALERT_TO"].to_s.split(/[,;\s]+/).reject(&:empty?)
+  to = [user] if to.empty?
   up = new_p > old_p
   pct = ((new_p - old_p) * 100.0 / old_p).round(1)
   subject = "#{up ? '🔺 Price up' : '🔻 Price down'}: #{product} on #{label} ₹#{old_p} → ₹#{new_p}"
@@ -329,7 +331,7 @@ def send_alert(product, label, old_p, new_p, url)
     Listing: #{url}
     Dashboard: #{ENV['DASHBOARD_URL']}
   TXT
-  msg = "From: Price Tracker <#{user}>\r\nTo: #{to}\r\n" \
+  msg = "From: Price Tracker <#{user}>\r\nTo: #{to.join(", ")}\r\n" \
         "Subject: =?UTF-8?B?#{[subject].pack('m0')}?=\r\n" \
         "MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\n\r\n#{body}"
   smtp = Net::SMTP.new("smtp.gmail.com", 587)
