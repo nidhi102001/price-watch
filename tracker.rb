@@ -25,15 +25,23 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 " \
 
 # Sheet column header -> platform key. Add a column with one of these headers
 # (e.g. "Meesho URL") and the tracker picks it up automatically.
+# A column counts when its header is the platform name, optionally followed by
+# "URL" or "link" ("Myntra", "Myntra URL"). "Last Myntra Price" is ignored.
+def col(name)
+  /\A\s*#{name}(\s*(url|link))?\s*\z/i
+end
+
 PLATFORMS = {
-  "website"  => { label: "Urban Yog", header: /website\s*url/i },
-  "amazon"   => { label: "Amazon",    header: /amazon\s*url/i },
-  "flipkart" => { label: "Flipkart",  header: /flipkart\s*url/i },
-  "meesho"   => { label: "Meesho",    header: /meesho\s*url/i },
-  "myntra"   => { label: "Myntra",    header: /myntra\s*url/i },
-  "jiomart"  => { label: "JioMart",   header: /jio\s*mart\s*url/i },
-  "nykaa"    => { label: "Nykaa",     header: /nykaa\s*url/i },
-  "ajio"     => { label: "Ajio",      header: /ajio\s*url/i },
+  "website"  => { label: "Urban Yog", header: col("website") },
+  "amazon"   => { label: "Amazon",    header: col("amazon") },
+  "flipkart" => { label: "Flipkart",  header: col("flipkart") },
+  "myntra"   => { label: "Myntra",    header: col("myntra") },
+  "nykaa"    => { label: "Nykaa",     header: col("nykaa") },
+  "meesho"   => { label: "Meesho",    header: col("meesho") },
+  "jiomart"  => { label: "JioMart",   header: col("jio\\s*mart") },
+  "ajio"     => { label: "Ajio",      header: col("ajio") },
+  "blinkit"  => { label: "Blinkit",   header: col("blinkit") },
+  "zepto"    => { label: "Zepto",     header: col("zepto") },
 }.freeze
 
 # Fetch with curl: some stores block Ruby's built-in HTTP client but accept curl.
@@ -251,8 +259,21 @@ def fetch_price(platform, url)
   fetch_with_retry(platform == "amazon" ? 2 : 3) { fetch_price_once(platform, url) }
 end
 
+def fetch_myntra(url)
+  html = http_get(url)
+  style = url[%r{/(\d{6,})(?:/|\?|$)}, 1]
+  # The page data holds "price":{"mrp":1499,"discounted":999} for the product shown.
+  price_json = html[/"price":\{"mrp":(\d+),"discounted":(\d+)\}/]
+  raise "price not found" unless price_json
+  mrp, price = $1.to_i, $2.to_i
+  raise "page is for a different product" if style && !html.include?(style)
+  in_stock = !html.include?('"outOfStock":true')
+  { price: price, mrp: mrp, in_stock: in_stock }
+end
+
 def fetch_price_once(platform, url)
   case platform
+  when "myntra"   then fetch_myntra(url)
   when "website"  then fetch_website(url)
   when "amazon"   then fetch_amazon(url)
   when "flipkart" then fetch_flipkart(url)
