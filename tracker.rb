@@ -45,11 +45,11 @@ PLATFORMS = {
 }.freeze
 
 # Fetch with curl: some stores block Ruby's built-in HTTP client but accept curl.
-def http_get(url)
+def http_get(url, ua = UA)
   require "open3"
   out, err, st = Open3.capture3(
     "curl", "-sS", "-L", "--compressed", "--max-time", "40",
-    "-A", UA, "-H", "Accept-Language: en-IN,en;q=0.9",
+    "-A", ua, "-H", "Accept-Language: en-IN,en;q=0.9",
     "-H", "Accept: text/html,application/json;q=0.9,*/*;q=0.8",
     "-w", "\n%{http_code}", url,
     binmode: true
@@ -237,7 +237,10 @@ end
 # Generic fallback for Meesho, Myntra, JioMart, Nykaa, Ajio: schema.org
 # product data or Open Graph price tags, which these sites all publish.
 def fetch_generic(url)
-  html = http_get(url)
+  parse_generic(http_get(url))
+end
+
+def parse_generic(html)
   html.scan(%r{<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>}m).flatten.each do |blob|
     data = JSON.parse(blob) rescue next
     Array(data["@graph"] || data).each do |it|
@@ -259,16 +262,40 @@ def fetch_price(platform, url)
   fetch_with_retry(platform == "amazon" ? 2 : 3) { fetch_price_once(platform, url) }
 end
 
+MOBILE_UA = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1".freeze
+
+# Myntra sometimes sends cloud servers a cut-down page, so try the desktop
+# page first and the mobile page second, and record what came back if both fail.
 def fetch_myntra(url)
-  html = http_get(url)
+  notes = []
+  [UA, MOBILE_UA].each do |ua|
+    html = http_get(url, ua)
+    r = parse_myntra(html, url)
+    return r if r
+    title = html[%r{<title>([^<]{0,80})}i, 1].to_s.strip
+    notes << "#{ua == UA ? "desktop" : "mobile"}: #{html.bytesize / 1024} KB, title #{title.empty? ? "none" : title}"
+  end
+  raise "price not found (#{notes.join("; ")})"
+end
+
+def parse_myntra(html, url)
   style = url[%r{/(\d{6,})(?:/|\?|$)}, 1]
   # The page data holds "price":{"mrp":1499,"discounted":999} for the product shown.
-  price_json = html[/"price":\{"mrp":(\d+),"discounted":(\d+)\}/]
-  raise "price not found" unless price_json
-  mrp, price = $1.to_i, $2.to_i
-  raise "page is for a different product" if style && !html.include?(style)
-  in_stock = !html.include?('"outOfStock":true')
-  { price: price, mrp: mrp, in_stock: in_stock }
+  if html =~ /"price":\{"mrp":(\d+),"discounted":(\d+)\}/
+    raise "page is for a different product" if style && !html.include?(style)
+    return { price: $2.to_i, mrp: $1.to_i, in_stock: !html.include?(%q("outOfStock":true)) }
+  end
+  # The mobile page keeps the same numbers as separate "discounted" and "mrp" fields.
+  disc = html[/"discounted":(\d+)/, 1]
+  if disc && (style.nil? || html.include?(style))
+    mrp = html[/"mrp":(\d+)/, 1]
+    return { price: disc.to_i, mrp: mrp && mrp.to_i, in_stock: !html.include?(%q("outOfStock":true)) }
+  end
+  # Fall back to the standard product data (schema.org / Open Graph) on the page.
+  parse_generic(html).merge(mrp: nil)
+rescue RuntimeError => e
+  raise if e.message.start_with?("page is for")
+  nil
 end
 
 def fetch_price_once(platform, url)
