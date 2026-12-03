@@ -2,8 +2,8 @@ name: Hourly price check
 
 on:
   schedule:
-    - cron: "7 * * * *"
-  workflow_dispatch:
+    - cron: "7 * * * *"   # every hour at :07 (GitHub may start it a few minutes late)
+  workflow_dispatch:      # "Run workflow" button for a manual check
 
 permissions:
   contents: write
@@ -22,11 +22,14 @@ jobs:
       url: ${{ steps.deploy_first.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.3"
+
       - name: Install mail library
         run: gem install net-smtp csv --no-document
+
       - name: Check prices and email changes
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -35,8 +38,10 @@ jobs:
           SPAPI_CLIENT_ID: ${{ secrets.SPAPI_CLIENT_ID }}
           SPAPI_CLIENT_SECRET: ${{ secrets.SPAPI_CLIENT_SECRET }}
           SPAPI_REFRESH_TOKEN: ${{ secrets.SPAPI_REFRESH_TOKEN }}
+          MAC_PLATFORMS: myntra, amazon   # sites that block GitHub; your Mac checks them (see mac-check.yml)
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: ruby tracker.rb
+
       - name: Save new prices
         run: |
           git config user.name "price-tracker-bot"
@@ -45,20 +50,26 @@ jobs:
           git diff --cached --quiet || git commit -m "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --quiet origin main || true
           git push
+
       - name: Build dashboard site
         run: |
           mkdir -p _site
           { echo '<!doctype html><html lang="en"><head>'; cat docs/index.html; echo '</html>'; } > _site/index.html
           cp docs/data.json _site/data.json
+
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+
       - id: deploy_first
         uses: actions/deploy-pages@v4
         continue-on-error: true
+
+      # GitHub sometimes can't find the uploaded site for a moment; wait and retry.
       - name: Wait before retrying publish
         if: steps.deploy_first.outcome == 'failure'
         run: sleep 30
+
       - id: deploy
         if: steps.deploy_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
