@@ -1,0 +1,40 @@
+name: Mac price check
+
+# Myntra blocks GitHub's servers, so this runs on your own Mac (a "self-hosted
+# runner") right after each hourly check. It saves Myntra prices to
+# docs/mac_prices.json, and the next hourly check puts them on the dashboard and
+# emails any changes. If the Mac is asleep, the run waits and the rest of the
+# dashboard keeps updating as usual.
+
+on:
+  workflow_run:
+    workflows: ["Hourly price check"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mac-check
+  cancel-in-progress: true   # only the newest waiting run matters
+
+jobs:
+  mac:
+    runs-on: [self-hosted, macOS]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check Myntra prices
+        env:
+          ONLY_PLATFORMS: myntra, amazon
+        run: /usr/bin/ruby tracker.rb
+
+      - name: Save Myntra prices
+        run: |
+          git config user.name "price-tracker-bot"
+          git config user.email "price-tracker-bot@users.noreply.github.com"
+          git add docs/mac_prices.json
+          git diff --cached --quiet || git commit -m "Mac prices $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase --quiet origin main && git push && break; sleep 10; done
