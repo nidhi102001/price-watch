@@ -36,6 +36,7 @@
   --bad: #ff8a80; --bad-soft: #3e1f1d; --warn: #e6b45c; color-scheme: dark;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
   font: 14px/1.5 var(--font-body);
@@ -115,6 +116,38 @@ a.cell:hover { border-color: var(--muted); }
 .spark path.l { fill: none; stroke: var(--accent); stroke-width: 1.5; }
 .spark circle { fill: var(--accent); }
 
+/* Tabs: "Current prices" (home) and "Price changes". */
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.tabs a {
+  font: 600 14px var(--font-body); color: var(--muted); text-decoration: none; white-space: nowrap;
+  padding: 10px 14px; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  display: flex; align-items: center; gap: 8px;
+}
+.tabs a:hover { color: var(--ink); }
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+.tabs .count { font-size: 12px; font-weight: 600; background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 1px 8px; }
+.view { display: flex; flex-direction: column; gap: 24px; }
+.changes-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
+.changes-head a { color: var(--accent); font-weight: 600; text-decoration: none; font-size: 13px; }
+.changes-head a:hover { text-decoration: underline; }
+.toolbar select {
+  font: inherit; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px;
+}
+.day { display: flex; flex-direction: column; gap: 8px; }
+.day h3 { margin: 0; font: 600 12px var(--font-body); color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.chg-list { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.chg-list li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; padding: 11px 14px; border-top: 1px solid var(--line); }
+.chg-list li:first-child { border-top: 0; }
+.chg-list .name { font-weight: 600; min-width: 0; }
+.chg-list .plat { color: var(--muted); font-size: 13px; }
+.chg-list .move { text-align: right; white-space: nowrap; }
+.chg-list .move small { display: block; font-size: 12px; }
+.chg-list .time { color: var(--muted); font-size: 12px; }
+@media (max-width: 560px) {
+  .chg-list li { grid-template-columns: minmax(0, 1fr) auto; }
+  .chg-list .time { grid-column: 1 / -1; order: -1; }
+}
 footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
 footer p { margin: 0 0 6px; max-width: 70ch; }
 @media (prefers-reduced-motion: no-preference) { .cell { transition: border-color .15s; } }
@@ -129,24 +162,50 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
     <div class="updated"><span class="dot" id="dot"></span><span id="updated">Loading prices…</span></div>
   </header>
 
-  <section class="summary" id="summary" aria-label="Summary"></section>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#prices" data-view="prices" aria-current="page">Current prices</a>
+    <a href="#changes" data-view="changes">Price changes <span class="count" id="chg-count" hidden></span></a>
+  </nav>
 
-  <section class="changes" aria-labelledby="ch-h">
-    <h2 id="ch-h">Price changes in the last 7 days</h2>
-    <ul id="changes"></ul>
-  </section>
+  <div class="view" id="view-prices">
+    <section class="summary" id="summary" aria-label="Summary"></section>
 
-  <div class="toolbar">
-    <label for="q" hidden>Search products</label>
-    <input id="q" type="search" placeholder="Search products…" autocomplete="off">
-    <div class="filters" role="group" aria-label="Filter">
-      <button type="button" data-f="all" aria-pressed="true">All</button>
-      <button type="button" data-f="undercut">Cheaper elsewhere</button>
-      <button type="button" data-f="changed">Changed this week</button>
+    <section class="changes" aria-labelledby="ch-h">
+      <div class="changes-head">
+        <h2 id="ch-h">Latest price changes</h2>
+        <a href="#changes">See all changes →</a>
+      </div>
+      <ul id="latest"></ul>
+    </section>
+
+    <div class="toolbar">
+      <label for="q" hidden>Search products</label>
+      <input id="q" type="search" placeholder="Search products…" autocomplete="off">
+      <div class="filters" role="group" aria-label="Filter">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="undercut">Cheaper elsewhere</button>
+        <button type="button" data-f="changed">Changed this week</button>
+      </div>
     </div>
+
+    <section class="list" id="list" aria-label="Products"></section>
   </div>
 
-  <section class="list" id="list" aria-label="Products"></section>
+  <div class="view" id="view-changes" hidden>
+    <div class="toolbar">
+      <label for="cq" hidden>Search price changes</label>
+      <input id="cq" type="search" placeholder="Search products…" autocomplete="off">
+      <label for="cplat" hidden>Platform</label>
+      <select id="cplat"><option value="">All platforms</option></select>
+      <div class="filters" role="group" aria-label="Direction" id="cdir">
+        <button type="button" data-d="all" aria-pressed="true">All</button>
+        <button type="button" data-d="down">▼ Drops</button>
+        <button type="button" data-d="up">▲ Rises</button>
+      </div>
+    </div>
+    <p class="sub" id="chg-note"></p>
+    <section id="all-changes" class="list" aria-label="All price changes"></section>
+  </div>
 
   <footer>
     <p>Prices come from the public product pages listed in your product sheet. To track a new product or platform, add a row or a column (for example “Nykaa”) to the sheet. The next hourly check picks it up.</p>
@@ -157,7 +216,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 <script id="embedded" type="application/json">null</script>
 <script>
 (function () {
-  var state = { data: null, q: "", f: "all" };
+  var state = { data: null, q: "", f: "all", cq: "", cplat: "", cdir: "all" };
   var WEEK = 7 * 24 * 3600 * 1000;
   var ORDER = ["website", "amazon", "flipkart", "myntra", "nykaa", "meesho", "jiomart", "ajio", "blinkit", "zepto"];
 
@@ -224,25 +283,84 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
     if (errors) { var t = el("div", "stat"); t.appendChild(el("b", null, errors)); t.appendChild(el("small", null, "Listings that failed last check")); box.appendChild(t); }
   }
 
-  function renderChanges(d) {
-    var ul = document.getElementById("changes"); ul.textContent = "";
+  // Every price change in the saved history (about 30 days), newest first.
+  function allChanges(d) {
     var items = [];
     d.products.forEach(function (p) {
       Object.keys(p.listings).forEach(function (k) {
-        var l = p.listings[k];
-        if (l.changed && l.previous_price != null && Date.now() - new Date(l.changed) < WEEK)
-          items.push({ p: p.name, k: k, l: l });
+        var h = p.listings[k].history || [];
+        for (var i = 1; i < h.length; i++) {
+          if (h[i].p != null && h[i - 1].p != null && h[i].p !== h[i - 1].p)
+            items.push({ name: p.name, k: k, t: h[i].t, from: h[i - 1].p, to: h[i].p, url: p.listings[k].url });
+        }
       });
     });
-    items.sort(function (a, b) { return new Date(b.l.changed) - new Date(a.l.changed); });
+    return items.sort(function (a, b) { return new Date(b.t) - new Date(a.t); });
+  }
+
+  function plat(d, k) { return k === "website" ? "Your website" : (d.platforms[k] || k); }
+
+  function renderLatest(d, items) {
+    var ul = document.getElementById("latest"); ul.textContent = "";
     if (!items.length) { ul.appendChild(el("li", "empty", "No price changes yet. Changes appear here, and you get an email for each one.")); return; }
-    items.slice(0, 15).forEach(function (it) {
+    items.slice(0, 3).forEach(function (it) {
       var li = el("li");
-      var up = it.l.price > it.l.previous_price;
+      var up = it.to > it.from;
       li.appendChild(el("span", up ? "up" : "down", up ? "▲ Up" : "▼ Down"));
-      li.appendChild(el("strong", null, it.p));
-      li.appendChild(el("span", null, (d.platforms[it.k] || it.k) + ": " + rupee(it.l.previous_price) + " → " + rupee(it.l.price)));
-      li.appendChild(el("span", "when", ist(it.l.changed)));
+      li.appendChild(el("strong", null, it.name));
+      li.appendChild(el("span", null, plat(d, it.k) + ": " + rupee(it.from) + " → " + rupee(it.to)));
+      li.appendChild(el("span", "when", ist(it.t)));
+      ul.appendChild(li);
+    });
+  }
+
+  function renderAllChanges(d, items) {
+    var sel = document.getElementById("cplat");
+    var keys = ORDER.filter(function (k) { return items.some(function (it) { return it.k === k; }); });
+    var cur = sel.value;
+    sel.textContent = ""; sel.appendChild(new Option("All platforms", ""));
+    keys.forEach(function (k) { sel.appendChild(new Option(plat(d, k), k)); });
+    sel.value = keys.indexOf(cur) >= 0 ? cur : "";
+    state.cplat = sel.value;
+
+    var q = state.cq.toLowerCase();
+    var shown = items.filter(function (it) {
+      if (q && it.name.toLowerCase().indexOf(q) < 0) return false;
+      if (state.cplat && it.k !== state.cplat) return false;
+      if (state.cdir === "up") return it.to > it.from;
+      if (state.cdir === "down") return it.to < it.from;
+      return true;
+    });
+    var badge = document.getElementById("chg-count");
+    badge.textContent = items.length; badge.hidden = !items.length;
+    document.getElementById("chg-note").textContent = items.length
+      ? "Showing " + shown.length + " of " + items.length + " price changes from the last 30 days. Times are IST."
+      : "";
+
+    var box = document.getElementById("all-changes"); box.textContent = "";
+    if (!items.length) { box.appendChild(el("p", "empty", "No price changes yet. Each change appears here, and you get an email for it.")); return; }
+    if (!shown.length) { box.appendChild(el("p", "empty", "No changes match. Clear the search or pick another filter.")); return; }
+    var day = null, ul = null;
+    shown.forEach(function (it) {
+      var label = new Date(it.t).toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata", weekday: "short", day: "numeric", month: "short", year: "numeric" });
+      if (label !== day) {
+        day = label;
+        var g = el("div", "day"); g.appendChild(el("h3", null, label));
+        ul = el("ul", "chg-list"); g.appendChild(ul); box.appendChild(g);
+      }
+      var up = it.to > it.from;
+      var li = el("li");
+      li.appendChild(el("span", "time", new Date(it.t).toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit" })));
+      var who = el("span"); who.appendChild(el("span", "name", it.name)); who.appendChild(document.createElement("br"));
+      var href = safeUrl(it.url);
+      var pl = el(href ? "a" : "span", "plat", plat(d, it.k));
+      if (href) { pl.href = href; pl.target = "_blank"; pl.rel = "noopener"; }
+      who.appendChild(pl); li.appendChild(who);
+      var mv = el("span", "move");
+      mv.appendChild(el("span", up ? "up" : "down", (up ? "▲ " : "▼ ") + rupee(it.from) + " → " + rupee(it.to)));
+      var pct = Math.round((it.to - it.from) / it.from * 1000) / 10;
+      mv.appendChild(el("small", up ? "up" : "down", (up ? "+" : "−") + rupee(Math.abs(it.to - it.from)) + " (" + (up ? "+" : "−") + Math.abs(pct) + "%)"));
+      li.appendChild(mv);
       ul.appendChild(li);
     });
   }
@@ -290,7 +408,10 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
         }
         if (meta.childNodes.length) c.appendChild(meta);
         if (l.in_stock === false) c.appendChild(el("span", "oos", "Out of stock"));
-        if (l.error) c.appendChild(el("span", "err", "Last check failed. Showing price from " + ago(l.checked) + "."));
+        if (l.error) {
+          var why = /Mac/.test(l.error) ? "Waiting for your Mac to check." : "Last check failed.";
+          c.appendChild(el("span", "err", l.price != null && l.checked ? why + " Price from " + ago(l.checked) + "." : why + " No price yet."));
+        }
         var sp = spark(l.history); if (sp) c.appendChild(sp);
         cells.appendChild(c);
       });
@@ -305,17 +426,37 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
     var age = Date.now() - new Date(d.updated);
     document.getElementById("dot").classList.toggle("stale", age > 3 * 3600 * 1000);
     document.getElementById("updated").textContent = "Last checked " + ist(d.updated) + " IST (" + ago(d.updated) + ")";
-    renderSummary(d, rows); renderChanges(d); renderList(d, rows);
+    var items = allChanges(d);
+    renderSummary(d, rows); renderLatest(d, items); renderList(d, rows); renderAllChanges(d, items);
   }
 
-  document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
-  Array.prototype.forEach.call(document.querySelectorAll(".filters button"), function (b) {
-    b.addEventListener("click", function () {
-      state.f = b.dataset.f;
-      document.querySelectorAll(".filters button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-      render();
+  // Tabs: #prices (home) and #changes.
+  function route() {
+    var v = location.hash === "#changes" ? "changes" : "prices";
+    document.getElementById("view-prices").hidden = v !== "prices";
+    document.getElementById("view-changes").hidden = v !== "changes";
+    document.querySelectorAll(".tabs a").forEach(function (a) {
+      if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
-  });
+  }
+  window.addEventListener("hashchange", function () { route(); window.scrollTo(0, 0); });
+  route();
+
+  document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+  document.getElementById("cq").addEventListener("input", function (e) { state.cq = e.target.value; render(); });
+  document.getElementById("cplat").addEventListener("change", function (e) { state.cplat = e.target.value; render(); });
+  function group(sel, attr, key) {
+    var bs = document.querySelectorAll(sel + " button");
+    Array.prototype.forEach.call(bs, function (b) {
+      b.addEventListener("click", function () {
+        state[key] = b.dataset[attr];
+        Array.prototype.forEach.call(bs, function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        render();
+      });
+    });
+  }
+  group("#view-prices .filters", "f", "f");
+  group("#cdir", "d", "cdir");
 
   function load() {
     fetch("data.json?t=" + Date.now(), { cache: "no-store" })
@@ -327,7 +468,8 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
       });
   }
   load();
-  setInterval(load, 10 * 60 * 1000);
+  setInterval(load, 5 * 60 * 1000); // picks up each hourly check without a manual refresh
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
   setInterval(render, 60 * 1000);
 })();
 </script>
