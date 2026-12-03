@@ -10,6 +10,10 @@
 #   ALERT_TO        address(es) that receive alerts, comma-separated (defaults to SMTP_USER)
 #   SPAPI_CLIENT_ID / SPAPI_CLIENT_SECRET / SPAPI_REFRESH_TOKEN
 #                   Amazon Seller Central app keys (optional, makes Amazon reliable)
+#   MAC_PLATFORMS   platforms checked by your Mac instead of GitHub (e.g. "myntra");
+#                   the main run takes their prices from docs/mac_prices.json
+#   ONLY_PLATFORMS  set by the Mac workflow: check just these platforms and write
+#                   docs/mac_prices.json instead of the dashboard data
 
 require "net/http"
 require "uri"
@@ -19,6 +23,11 @@ require "time"
 
 SHEET_ID = ENV["SHEET_ID"].to_s.strip.empty? ? "1YeBHfPhI035LQnUNbi8CJZpmsdHVoQdvP-6u7Pu2X7Q" : ENV["SHEET_ID"].strip
 DATA_FILE = File.join(__dir__, "docs", "data.json")
+MAC_FILE = File.join(__dir__, "docs", "mac_prices.json")
+MAC_STALE_HOURS = 3 # older Mac readings are shown as out of date
+def env_list(name); ENV[name].to_s.downcase.split(/[,\s]+/).reject(&:empty?); end
+ONLY_PLATFORMS = env_list("ONLY_PLATFORMS")
+MAC_PLATFORMS = env_list("MAC_PLATFORMS")
 HISTORY_LIMIT = 24 * 30 # keep ~30 days of hourly points
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 " \
      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -257,7 +266,32 @@ def parse_generic(html)
   { price: p, mrp: nil, in_stock: true }
 end
 
+# Prices your Mac checked (sites that block GitHub's servers), keyed by link.
+def mac_price(url)
+  @mac ||= File.exist?(MAC_FILE) ? JSON.parse(File.read(MAC_FILE)) : { "listings" => {} }
+  m = @mac["listings"][url]
+  raise "waiting for your Mac to check this link" unless m
+  raise m["error"] if m["error"]
+  checked = Time.parse(m["checked"])
+  if (Time.now - checked) / 3600 > MAC_STALE_HOURS
+    raise "your Mac has not checked since #{checked.getlocal('+05:30').strftime('%d %b, %I:%M %p')} (asleep or off?)"
+  end
+  { price: m["price"], mrp: m["mrp"], in_stock: m["in_stock"], checked: m["checked"] }
+end
+
 def fetch_price(platform, url)
+  if MAC_PLATFORMS.include?(platform) && ONLY_PLATFORMS.empty?
+    # Use your Mac's reading when it is recent; otherwise try from GitHub as usual.
+    begin
+      return mac_price(url)
+    rescue StandardError => mac_err
+      begin
+        return fetch_with_retry(platform == "amazon" ? 2 : 1) { fetch_price_once(platform, url) }
+      rescue StandardError
+        raise mac_err
+      end
+    end
+  end
   # Amazon page reads get one retry only, so a run stays well under an hour.
   fetch_with_retry(platform == "amazon" ? 2 : 3) { fetch_price_once(platform, url) }
 end
@@ -348,6 +382,31 @@ csv = http_get("https://docs.google.com/spreadsheets/d/#{SHEET_ID}/export?format
 rows = CSV.parse(csv, headers: true)
 cols = PLATFORMS.transform_values { |p| rows.headers.compact.find { |h| h =~ p[:header] } }
 
+# Mac mode: check only the listed platforms and save them for the main run.
+unless ONLY_PLATFORMS.empty?
+  out = {}
+  rows.each do |row|
+    PLATFORMS.each_key do |key|
+      next unless ONLY_PLATFORMS.include?(key) && cols[key]
+      url = clean_url(row[cols[key]], key)
+      next if url.nil? || out[url]
+      t = Time.now.utc.iso8601
+      begin
+        r = fetch_price(key, url)
+        out[url] = { "price" => r[:price], "mrp" => r[:mrp], "in_stock" => r[:in_stock], "checked" => t, "error" => nil }
+        puts "#{key}: Rs #{r[:price]}  #{url}"
+      rescue StandardError => e
+        out[url] = { "checked" => t, "error" => e.message }
+        puts "#{key}: ERROR #{e.message}  #{url}"
+      end
+      sleep(key == "amazon" ? 3 + rand(3) : 1)
+    end
+  end
+  File.write(MAC_FILE, JSON.pretty_generate("updated" => Time.now.utc.iso8601, "listings" => out))
+  puts "Done: #{out.values.count { |v| v['error'].nil? }} of #{out.size} links read."
+  exit
+end
+
 old = File.exist?(DATA_FILE) ? JSON.parse(File.read(DATA_FILE)) : { "products" => [] }
 old_by_name = old["products"].to_h { |p| [p["name"], p] }
 now = Time.now.utc.iso8601
@@ -369,7 +428,7 @@ products = rows.map do |row|
     begin
       r = fetch_price(key, url)
       entry.merge!("price" => r[:price], "mrp" => r[:mrp] || before["mrp"], "in_stock" => r[:in_stock],
-                   "checked" => now, "error" => nil)
+                   "checked" => r[:checked] || now, "error" => nil)
       old_p = before["price"]
       if r[:price] && old_p && r[:price] != old_p
         entry["changed"] = now
@@ -392,6 +451,7 @@ products = rows.map do |row|
       puts "  #{key}: ERROR #{e.message}"
     end
     listings[key] = entry
+    next if entry["error"].nil? && entry["checked"] != now # came from the Mac file, no pause needed
     sleep(key == "amazon" ? 3 + rand(3) : (key == "website" ? 0.3 : 1))
   end
   { "name" => name, "listings" => listings }
