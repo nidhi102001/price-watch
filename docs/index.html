@@ -218,6 +218,7 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 (function () {
   var state = { data: null, q: "", f: "all", cq: "", cplat: "", cdir: "all" };
   var WEEK = 7 * 24 * 3600 * 1000;
+  var UNTRACKED = ["nykaa", "zepto"]; // sites that block automated checks
   var ORDER = ["website", "amazon", "flipkart", "myntra", "nykaa", "meesho", "jiomart", "ajio", "blinkit", "instamart", "zepto"];
 
   function el(tag, cls, text) {
@@ -242,7 +243,8 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
   function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : null; }
 
   function analyse(p) {
-    var keys = ORDER.filter(function (k) { return p.listings[k]; });
+    // Only platforms with a price we've actually read (never-read or untrackable ones are hidden).
+    var keys = ORDER.filter(function (k) { return p.listings[k] && p.listings[k].price != null && UNTRACKED.indexOf(k) < 0; });
     var priced = keys.filter(function (k) { return p.listings[k].price != null && p.listings[k].in_stock !== false; });
     var min = Math.min.apply(null, priced.map(function (k) { return p.listings[k].price; }));
     var own = p.listings.website && p.listings.website.price;
