@@ -38,7 +38,7 @@ jobs:
           SPAPI_CLIENT_ID: ${{ secrets.SPAPI_CLIENT_ID }}
           SPAPI_CLIENT_SECRET: ${{ secrets.SPAPI_CLIENT_SECRET }}
           SPAPI_REFRESH_TOKEN: ${{ secrets.SPAPI_REFRESH_TOKEN }}
-          MAC_PLATFORMS: myntra, amazon   # sites that block GitHub; your Mac checks them (see mac-check.yml)
+          MAC_PLATFORMS: myntra, amazon, blinkit, instamart   # sites that block GitHub; your Mac checks them (see mac-check.yml)
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: ruby tracker.rb
 
