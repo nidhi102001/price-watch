@@ -28,7 +28,7 @@ jobs:
 
       - name: Check Myntra prices
         env:
-          ONLY_PLATFORMS: myntra, amazon
+          ONLY_PLATFORMS: myntra, amazon, blinkit, instamart
         run: /usr/bin/ruby tracker.rb
 
       - name: Save Myntra prices
