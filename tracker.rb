@@ -28,6 +28,9 @@ MAC_STALE_HOURS = 3 # older Mac readings are shown as out of date
 def env_list(name); ENV[name].to_s.downcase.split(/[,\s]+/).reject(&:empty?); end
 ONLY_PLATFORMS = env_list("ONLY_PLATFORMS")
 MAC_PLATFORMS = env_list("MAC_PLATFORMS")
+# Sites that refuse automated checks even from your Mac (bot walls), so their
+# links in the sheet are kept for reference but not checked or shown.
+UNTRACKED = %w[nykaa zepto].freeze
 HISTORY_LIMIT = 24 * 30 # keep ~30 days of hourly points
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 " \
      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -416,7 +419,7 @@ unless ONLY_PLATFORMS.empty?
     PLATFORMS.each_key do |key|
       next unless ONLY_PLATFORMS.include?(key) && cols[key]
       url = clean_url(row[cols[key]], key)
-      next if url.nil? || out[url]
+      next if url.nil? || out[url] || UNTRACKED.include?(key)
       t = Time.now.utc.iso8601
       begin
         r = fetch_price(key, url)
@@ -449,7 +452,7 @@ products = rows.map do |row|
   listings = {}
   PLATFORMS.each_key do |key|
     url = clean_url(row[cols[key]], key) if cols[key]
-    next if url.nil?
+    next if url.nil? || UNTRACKED.include?(key)
     before = (prev["listings"] || {})[key] || {}
     entry = { "url" => url, "history" => before["history"] || [] }
     begin
