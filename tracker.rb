@@ -51,6 +51,7 @@ PLATFORMS = {
   "ajio"     => { label: "Ajio",      header: col("ajio") },
   "blinkit"  => { label: "Blinkit",   header: col("blinkit") },
   "zepto"    => { label: "Zepto",     header: col("zepto") },
+  "instamart"=> { label: "Instamart", header: col("(swiggy\\s*)?instamart") },
 }.freeze
 
 # Fetch with curl: some stores block Ruby's built-in HTTP client but accept curl.
@@ -332,12 +333,38 @@ rescue RuntimeError => e
   nil
 end
 
+# Blinkit: the page lists products as records; ours has "product_id":<prid from the link>.
+# Without a delivery location Blinkit marks items out of stock, so a price above 0
+# counts as available; price 0 means Blinkit isn't selling it right now.
+def fetch_blinkit(url)
+  html = http_get(url)
+  id = url[%r{/prid/(\d+)}, 1] or raise "link has no product id (prid)"
+  rec = html[/\{[^{}]*"product_id":#{id}[,}][^{}]*\}/] or raise "price not found"
+  price = rec[/"price":(\d+)/, 1].to_i
+  mrp = rec[/"mrp":(\d+)/, 1].to_i
+  raise "not available on Blinkit right now" if price.zero?
+  { price: price, mrp: mrp.positive? ? mrp : nil, in_stock: true }
+end
+
+# Instamart: the standard product data has the selling price; the MRP sits next to
+# the same selling price in the page data.
+def fetch_instamart(url)
+  html = http_get(url)
+  price = html[/"offers":\s*\{[^}]*?"price":\s*"?([\d.]+)/m, 1] or raise "price not found"
+  price = price.to_f.round
+  in_stock = html[/"offers":\s*\{[^}]*?"availability":\s*"([^"]+)/m, 1].to_s !~ /OutOfStock/i
+  mrp = html[/"mrp":\{"currencyCode":"INR","units":"(\d+)"[^}]*\},"offerPrice":\{"currencyCode":"INR","units":"#{price}"/, 1]
+  { price: price, mrp: mrp && mrp.to_i, in_stock: in_stock }
+end
+
 def fetch_price_once(platform, url)
   case platform
   when "myntra"   then fetch_myntra(url)
   when "website"  then fetch_website(url)
   when "amazon"   then fetch_amazon(url)
   when "flipkart" then fetch_flipkart(url)
+  when "blinkit"  then fetch_blinkit(url)
+  when "instamart" then fetch_instamart(url)
   else fetch_generic(url)
   end
 end
