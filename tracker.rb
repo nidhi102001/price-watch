@@ -223,7 +223,10 @@ def fetch_amazon(url)
   price = money(block[/a-price-whole">([\d,]+)/, 1])
   mrp = money(block[/M\.R\.P\.:.{0,300}?a-offscreen">₹([\d,.]+)/m, 1]) ||
         money(block[/a-text-price"[^>]*>\s*<span class="a-offscreen">₹([\d,.]+)/m, 1])
-  in_stock = !html.include?("Currently unavailable")
+  # Read stock only from the visible availability line: the words "Currently unavailable"
+  # also sit in a hidden list of page labels on every product, in stock or not.
+  avail = html[/id="availability".{0,1500}/m].to_s.split("<script").first.to_s
+  in_stock = !(avail =~ /Currently unavailable|out of stock/i || html.include?('id="outOfStock"'))
   raise "price not found" unless price || !in_stock
   { price: price, mrp: mrp, in_stock: in_stock }
 end
