@@ -492,4 +492,14 @@ File.write(DATA_FILE, JSON.pretty_generate(
   "platforms" => PLATFORMS.transform_values { |p| p[:label] },
   "products" => products,
 ))
+# A plain price table for the Google Sheet (its "Live prices" tab reads it with
+# IMPORTDATA): one row per product, one column per platform, blank = no price.
+SHEET_COLS = %w[website amazon flipkart myntra blinkit nykaa instamart zepto].freeze
+checked_ist = Time.parse(now).getlocal("+05:30").strftime("%-d %b %Y, %-I:%M %p")
+File.write(File.join(__dir__, "docs", "prices.csv"), CSV.generate do |out|
+  out << ["Product name"] + SHEET_COLS + ["Last Checked"]
+  products.each do |p|
+    out << [p["name"]] + SHEET_COLS.map { |k| p["listings"].dig(k, "price") } + [checked_ist]
+  end
+end)
 puts "Done: #{products.size} products, #{alerts} price changes."
