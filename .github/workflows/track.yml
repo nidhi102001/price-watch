@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "price-tracker-bot"
           git config user.email "price-tracker-bot@users.noreply.github.com"
-          git add docs/data.json
+          git add docs/data.json docs/prices.csv
           git diff --cached --quiet || git commit -m "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --quiet origin main || true
           git push
@@ -56,6 +56,7 @@ jobs:
           mkdir -p _site
           { echo '<!doctype html><html lang="en"><head>'; cat docs/index.html; echo '</html>'; } > _site/index.html
           cp docs/data.json _site/data.json
+          cp docs/prices.csv _site/prices.csv 2>/dev/null || true
 
       - uses: actions/upload-pages-artifact@v4
         with:
