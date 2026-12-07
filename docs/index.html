@@ -242,9 +242,17 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
   }
   function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : null; }
 
+  // Show only prices we could actually read. A listing whose latest check failed keeps its
+  // last good price for a few hours, then is hidden until a check works again.
+  var KEEP_FAILED_MS = 6 * 3600 * 1000;
+  function showable(l) {
+    if (!l || l.price == null) return false;
+    if (!l.error) return true;
+    return !!l.checked && Date.now() - new Date(l.checked) < KEEP_FAILED_MS;
+  }
+
   function analyse(p) {
-    // Only platforms with a price we've actually read (never-read or untrackable ones are hidden).
-    var keys = ORDER.filter(function (k) { return p.listings[k] && p.listings[k].price != null && UNTRACKED.indexOf(k) < 0; });
+    var keys = ORDER.filter(function (k) { return UNTRACKED.indexOf(k) < 0 && showable(p.listings[k]); });
     var priced = keys.filter(function (k) { return p.listings[k].price != null && p.listings[k].in_stock !== false; });
     var min = Math.min.apply(null, priced.map(function (k) { return p.listings[k].price; }));
     var own = p.listings.website && p.listings.website.price;
@@ -273,16 +281,14 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 
   function renderSummary(d, rows) {
     var box = document.getElementById("summary"); box.textContent = "";
-    var listings = 0, under = 0, changed = 0, errors = 0;
+    var listings = 0, under = 0, changed = 0;
     rows.forEach(function (r) {
       listings += r.a.keys.length;
       if (r.a.undercut.length) under++;
       if (r.a.changed) changed++;
-      r.a.keys.forEach(function (k) { if (r.p.listings[k].error) errors++; });
     });
     [[rows.length, "Products tracked"], [listings, "Listings checked"], [under, "Cheaper elsewhere than your site"], [changed, "Changed this week"]]
       .forEach(function (s) { var t = el("div", "stat"); t.appendChild(el("b", null, s[0])); t.appendChild(el("small", null, s[1])); box.appendChild(t); });
-    if (errors) { var t = el("div", "stat"); t.appendChild(el("b", null, errors)); t.appendChild(el("small", null, "Listings that failed last check")); box.appendChild(t); }
   }
 
   // Every price change in the saved history (about 30 days), newest first.
@@ -410,10 +416,6 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
         }
         if (meta.childNodes.length) c.appendChild(meta);
         if (l.in_stock === false) c.appendChild(el("span", "oos", "Out of stock"));
-        if (l.error) {
-          var why = /Mac/.test(l.error) ? "Waiting for your Mac to check." : "Last check failed.";
-          c.appendChild(el("span", "err", l.price != null && l.checked ? why + " Price from " + ago(l.checked) + "." : why + " No price yet."));
-        }
         var sp = spark(l.history); if (sp) c.appendChild(sp);
         cells.appendChild(c);
       });
