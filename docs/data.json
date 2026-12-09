@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:26:18Z",
+  "updated": "2026-12-09T17:01:24Z",
   "platforms": {
     "website": "Urban Yog",
     "amazon": "Amazon",
@@ -28,7 +28,7 @@
           "price": 1399,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -144,7 +144,7 @@
           "price": 1599,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-08T13:01:23Z",
           "previous_price": 1500
@@ -195,7 +195,7 @@
           "price": 1499,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-09T05:01:20Z",
           "previous_price": 1349
@@ -216,7 +216,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -261,9 +261,9 @@
           "mrp": 1499,
           "in_stock": true,
           "checked": "2026-12-09T16:26:18Z",
-          "error": null,
           "changed": "2026-12-09T01:01:26Z",
-          "previous_price": 999
+          "previous_price": 999,
+          "error": "your Mac has not checked since 07 Dec, 11:33 PM (asleep or off?)"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-facial-hair-remover-women-painless-epilator-silky-smooth-skin-cordless/p/itmc6ddabdc40205?pid=EPRHFJH5NNGQRP25",
@@ -280,7 +280,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-01T13:01:23Z",
           "previous_price": 899
@@ -344,7 +344,7 @@
           "price": 902,
           "mrp": 1499,
           "in_stock": false,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-09T15:01:23Z",
           "previous_price": 999
@@ -365,7 +365,7 @@
           "price": 849,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -390,9 +390,9 @@
           "mrp": 1199,
           "in_stock": true,
           "checked": "2026-12-09T16:26:18Z",
-          "error": null,
           "changed": "2026-12-08T08:01:17Z",
-          "previous_price": 949
+          "previous_price": 949,
+          "error": "your Mac has not checked since 07 Dec, 11:33 PM (asleep or off?)"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-fuzz-off-mini-body-trimmer-women-painless-bikini-hair-remover-fully-waterproof-40-min-runtime-0-length-settings/p/itm58b47b4b217d8?pid=TMRHHDEZ9YHZQZF7",
@@ -405,7 +405,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": false,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -462,7 +462,7 @@
           "price": 279,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -498,7 +498,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 329
@@ -551,7 +551,7 @@
           "price": 449,
           "mrp": 699,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -567,7 +567,7 @@
           "price": 499,
           "mrp": 555,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -583,7 +583,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -604,7 +604,7 @@
           "price": 324,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -620,10 +620,10 @@
           "price": 347,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-09T14:01:24Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:33 PM (asleep or off?)"
+          "previous_price": null
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-hair-removal-brazilian-wax-face-eyebrow-back-bikini-area-lips-arms/p/itm298e0c7a67456?pid=HRMH3HHXFYXRDGJG",
@@ -636,7 +636,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -689,7 +689,7 @@
           "price": 549,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -721,7 +721,7 @@
           "price": 649,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -750,7 +750,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-06T06:01:13Z",
           "previous_price": 789
@@ -810,7 +810,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-08T13:01:23Z",
           "previous_price": 1000
@@ -863,7 +863,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -903,7 +903,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -960,7 +960,7 @@
           "price": 699,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -977,9 +977,9 @@
           "mrp": 1700,
           "in_stock": true,
           "checked": "2026-12-09T16:26:18Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "your Mac has not checked since 07 Dec, 11:34 PM (asleep or off?)"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-hair-removal-cream-spray/p/itm9d293b96e3943?pid=HRMGNC443CYTFSTP",
@@ -992,7 +992,7 @@
           "price": 799,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1037,7 +1037,7 @@
           "price": 249,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-08T06:01:20Z",
           "previous_price": 239
@@ -1053,10 +1053,10 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T15:01:23Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:34 PM (asleep or off?)"
+          "previous_price": null
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-berry-smooth-full-body-waxing-strips-blueberry-extract-argan-oil/p/itm7fe13f45b4d90?pid=HRMHKBN7ZSPXXAQY",
@@ -1073,7 +1073,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 279
@@ -1126,7 +1126,7 @@
           "price": 1289,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1142,7 +1142,7 @@
           "price": 1399,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1158,7 +1158,7 @@
           "price": 1399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1199,7 +1199,7 @@
           "price": 559,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1215,7 +1215,7 @@
           "price": 699,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1272,7 +1272,7 @@
           "price": 349,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1288,10 +1288,10 @@
           "price": 449,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:34 PM (asleep or off?)"
+          "previous_price": null
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-brazilian-wax-liposoluble-stripless-body-bikini-arms-lips-face/p/itmcd286789b7aa7?pid=HRMH7TTYTEPPKCGS",
@@ -1361,7 +1361,7 @@
           "price": 2799,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1393,7 +1393,7 @@
           "price": 2999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1434,7 +1434,7 @@
           "price": 399,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1450,10 +1450,10 @@
           "price": 499,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:35 PM (asleep or off?)"
+          "previous_price": null
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-herbal-hair-removal-wax-powder-safe-body-bikini-rose-oud-fragrance/p/itme4adb34835ab9?pid=HRMH8VF4ZKZUP7KW",
@@ -1466,7 +1466,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1487,7 +1487,7 @@
           "price": 399,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1503,10 +1503,10 @@
           "price": 449,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:35 PM (asleep or off?)"
+          "previous_price": null
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-c-riously-bright-gel-moisturiser-vitamin-c-e-niacinamide-kakadu-plum/p/itmc7320de155efe?pid=MSCHZ9FZJHPRGNWX",
@@ -1519,7 +1519,7 @@
           "price": 449,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1560,7 +1560,7 @@
           "price": 299,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1596,10 +1596,10 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": "2026-12-09T15:01:23Z",
-          "previous_price": 298,
-          "error": "your Mac has not checked since 07 Dec, 11:35 PM (asleep or off?)"
+          "previous_price": 298
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-dew-right-face-gel-moisturiser-hyaluronic-acid-probiotics-ceramides/p/itm9879517c236c9?pid=MSCHZ9FAMMPJETHR",
@@ -1612,7 +1612,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1653,7 +1653,7 @@
           "price": 359,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1669,7 +1669,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1685,7 +1685,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1722,7 +1722,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1738,10 +1738,10 @@
           "price": 349,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:35 PM (asleep or off?)"
+          "previous_price": null
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-sunscreen-spf-50-pa-one-melon-watermelon-cooling-gel-niacinamide-glow-boost/p/itm6d06d205a3215?pid=SNRHH7VTECFMNKDQ",
@@ -1754,7 +1754,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1807,7 +1807,7 @@
           "price": 329,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1823,10 +1823,10 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 07 Dec, 11:35 PM (asleep or off?)"
+          "previous_price": null
         },
         "myntra": {
           "url": "https://www.myntra.com/shaving-and-hair-removal/urbanyog/urbanyog-pain-free-hair-removal-cream-spray-with-tulip-extract---130ml/28798532/buy",
@@ -1876,7 +1876,7 @@
           "price": 649,
           "mrp": 798,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1893,9 +1893,9 @@
           "mrp": 1399,
           "in_stock": true,
           "checked": "2026-12-09T16:26:18Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "your Mac has not checked since 07 Dec, 11:35 PM (asleep or off?)"
         }
       }
     },
@@ -1913,7 +1913,7 @@
           "price": 219,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1937,10 +1937,10 @@
           "price": 279,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-09T16:01:31Z",
+          "checked": "2026-12-09T17:01:24Z",
+          "error": null,
           "changed": "2026-12-03T10:01:22Z",
-          "previous_price": 255,
-          "error": "your Mac has not checked since 07 Dec, 11:36 PM (asleep or off?)"
+          "previous_price": 255
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-acne-pimple-patch-invisible-facial-stickers-cover-100-hydrocolloid-acne-pimple-absorbing/p/itmfa0374d04fc12?pid=KMTHFKSEXHGTHCNX",
@@ -1953,7 +1953,7 @@
           "price": 279,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1990,7 +1990,7 @@
           "price": 179,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2030,7 +2030,7 @@
           "price": 199,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2067,7 +2067,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2083,7 +2083,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2107,7 +2107,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -2164,7 +2164,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2180,7 +2180,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2204,7 +2204,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -2256,7 +2256,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2277,7 +2277,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2321,7 +2321,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2362,7 +2362,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2394,7 +2394,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2431,7 +2431,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2463,7 +2463,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2500,7 +2500,7 @@
           "price": 139,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2532,7 +2532,7 @@
           "price": 149,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2569,7 +2569,7 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2594,9 +2594,9 @@
           "mrp": 120,
           "in_stock": true,
           "checked": "2026-12-09T16:26:18Z",
-          "error": null,
           "changed": "2026-12-03T22:01:23Z",
-          "previous_price": 101
+          "previous_price": 101,
+          "error": "your Mac has not checked since 07 Dec, 11:37 PM (asleep or off?)"
         },
         "flipkart": {
           "url": "https://www.flipkart.com/urbanyog-pimple-patches-salicylic-acid-12-dots-3-sizes-clear-skin-acne-care/p/itm34c3097ef2436?pid=KMTHN3ZXE9PXXYCK",
@@ -2609,7 +2609,7 @@
           "price": 119,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2646,7 +2646,7 @@
           "price": 1399,
           "mrp": 1899,
           "in_stock": false,
-          "checked": "2026-12-09T16:26:18Z",
+          "checked": "2026-12-09T17:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2663,9 +2663,9 @@
           "mrp": 1899,
           "in_stock": true,
           "checked": "2026-12-09T16:26:18Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "your Mac has not checked since 07 Dec, 11:37 PM (asleep or off?)"
         }
       }
     }
