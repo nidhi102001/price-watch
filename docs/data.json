@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:01:22Z",
+  "updated": "2026-12-14T13:01:24Z",
   "platforms": {
     "website": "Urban Yog",
     "amazon": "Amazon",
@@ -28,7 +28,7 @@
           "price": 1399,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -72,7 +72,7 @@
           "price": 1599,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-14T10:02:56Z",
+          "checked": "2026-12-14T12:03:06Z",
           "error": null,
           "changed": "2026-12-09T06:01:22Z",
           "previous_price": 1499
@@ -145,9 +145,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-12-08T13:01:23Z",
-          "previous_price": 1500
+          "previous_price": 1500,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/trimmer/urbanyog/urbanyog-7-in-1-women-trimmer-for-eyebrows-chin--upper-lip/39518031/buy",
@@ -168,7 +168,7 @@
           "price": 1599,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:02Z",
+          "checked": "2026-12-14T12:03:11Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 1519
@@ -199,7 +199,7 @@
           "price": 1499,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:05Z",
+          "checked": "2026-12-14T12:03:15Z",
           "error": null,
           "changed": "2026-12-09T05:01:20Z",
           "previous_price": 1349
@@ -220,7 +220,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -276,7 +276,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:07Z",
+          "checked": "2026-12-14T12:03:16Z",
           "error": null,
           "changed": "2026-12-11T19:01:25Z",
           "previous_price": 949
@@ -297,9 +297,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-12-01T13:01:23Z",
-          "previous_price": 899
+          "previous_price": 899,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/face-epilator/urbanyog/urbanyog-facial-hair-remover/31696978/buy",
@@ -320,7 +320,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:12Z",
+          "checked": "2026-12-14T12:03:22Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 949
@@ -336,7 +336,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:14Z",
+          "checked": "2026-12-14T12:03:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -368,7 +368,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": false,
-          "checked": "2026-12-14T10:03:15Z",
+          "checked": "2026-12-14T12:03:25Z",
           "error": null,
           "changed": "2026-12-13T19:01:15Z",
           "previous_price": 902
@@ -388,8 +388,8 @@
           ],
           "price": 849,
           "mrp": 1199,
-          "in_stock": false,
-          "checked": "2026-12-14T12:01:22Z",
+          "in_stock": true,
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -413,7 +413,7 @@
           "price": 999,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:17Z",
+          "checked": "2026-12-14T12:03:26Z",
           "error": null,
           "changed": "2026-12-08T08:01:17Z",
           "previous_price": 949
@@ -430,9 +430,9 @@
           "mrp": null,
           "in_stock": false,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/trimmer/urbanyog/urbanyog-fuzz-off-mini-body-trimmer-shaver/39941576/buy",
@@ -453,7 +453,7 @@
           "price": 999,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:24Z",
+          "checked": "2026-12-14T12:03:33Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 949
@@ -469,7 +469,7 @@
           "price": 1199,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:25Z",
+          "checked": "2026-12-14T12:03:34Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -490,7 +490,7 @@
           "price": 279,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -506,7 +506,7 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:27Z",
+          "checked": "2026-12-14T12:03:36Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -527,9 +527,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-12-02T11:01:23Z",
-          "previous_price": 329
+          "previous_price": 329,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-wax-and-essentials/urbanyog/urbanyog-liposoluble-facial-wax-strips-for-smooth-skin---20-strips/32456832/buy",
@@ -542,7 +542,7 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:34Z",
+          "checked": "2026-12-14T12:03:43Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -558,7 +558,7 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:36Z",
+          "checked": "2026-12-14T12:03:45Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -579,7 +579,7 @@
           "price": 449,
           "mrp": 699,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -595,7 +595,7 @@
           "price": 499,
           "mrp": 555,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:37Z",
+          "checked": "2026-12-14T12:03:46Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -612,9 +612,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -632,7 +632,7 @@
           "price": 324,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -648,7 +648,7 @@
           "price": 347,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:42Z",
+          "checked": "2026-12-14T12:03:52Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -665,9 +665,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-wax-and-essentials/urbanyog/urbanyog-liposoluble-brazilian-face-wax-beans---100-g/30955758/buy",
@@ -680,7 +680,7 @@
           "price": 379,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:48Z",
+          "checked": "2026-12-14T12:03:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -696,7 +696,7 @@
           "price": 379,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:49Z",
+          "checked": "2026-12-14T12:04:00Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -717,7 +717,7 @@
           "price": 549,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -733,7 +733,7 @@
           "price": 649,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:51Z",
+          "checked": "2026-12-14T12:04:02Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -750,9 +750,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -778,7 +778,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": "2026-12-06T06:01:13Z",
           "previous_price": 789
@@ -802,7 +802,7 @@
           "price": 899,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:03:56Z",
+          "checked": "2026-12-14T12:04:09Z",
           "error": null,
           "changed": "2026-12-11T18:01:16Z",
           "previous_price": 999
@@ -843,9 +843,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-12-08T13:01:23Z",
-          "previous_price": 1000
+          "previous_price": 1000,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/manicure-and-pedicure-kit/urbanyog/urbanyog-women-callus-remover-for-dead-skin-foot-scrubber-and-pedicure-machine/31697243/buy",
@@ -858,7 +858,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:03Z",
+          "checked": "2026-12-14T12:04:14Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -874,7 +874,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:05Z",
+          "checked": "2026-12-14T12:04:15Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -895,7 +895,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -915,7 +915,7 @@
           "price": 288,
           "mrp": 39999,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:06Z",
+          "checked": "2026-12-14T12:04:17Z",
           "error": null,
           "changed": "2026-12-11T04:01:18Z",
           "previous_price": 499
@@ -940,9 +940,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-11-30T12:01:26Z",
-          "previous_price": 527
+          "previous_price": 527,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/shaving-and-hair-removal/urbanyog/urbanyog-hair-removal-cream-spray-for-women---200-ml-tulip-flavour/26810794/buy",
@@ -963,7 +963,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:11Z",
+          "checked": "2026-12-14T12:04:24Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 474
@@ -979,7 +979,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:13Z",
+          "checked": "2026-12-14T12:04:25Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1000,7 +1000,7 @@
           "price": 699,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1016,7 +1016,7 @@
           "price": 799,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:14Z",
+          "checked": "2026-12-14T12:04:27Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1033,9 +1033,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/shaving-and-hair-removal/urbanyog/urbanyog-women-set-of-2-hair-removal-cream-spray-200-ml-each---tulip-flavour/32550379/buy",
@@ -1056,7 +1056,7 @@
           "price": 799,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:20Z",
+          "checked": "2026-12-14T12:04:34Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 759
@@ -1081,7 +1081,7 @@
           "price": 249,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": "2026-12-08T06:01:20Z",
           "previous_price": 239
@@ -1097,7 +1097,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:22Z",
+          "checked": "2026-12-14T12:04:35Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1118,9 +1118,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-12-02T11:01:23Z",
-          "previous_price": 279
+          "previous_price": 279,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-wax-and-essentials/urbanyog/urbanyog-berry-smooth-wax-strips---20-strips/39941518/buy",
@@ -1133,7 +1133,7 @@
           "price": 279,
           "mrp": 299,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:27Z",
+          "checked": "2026-12-14T12:04:41Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1149,7 +1149,7 @@
           "price": 299,
           "mrp": 299,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:28Z",
+          "checked": "2026-12-14T12:04:43Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1174,7 +1174,7 @@
           "price": 1299,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": "2026-12-11T07:01:21Z",
           "previous_price": 1289
@@ -1190,7 +1190,7 @@
           "price": 1399,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:29Z",
+          "checked": "2026-12-14T12:04:44Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1207,9 +1207,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-wax-and-essentials/urbanyog/urbanyog-roll-on-wax-heater-kit-with-roll-on-applicator---360-g/37513038/buy",
@@ -1230,7 +1230,7 @@
           "price": 1399,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:35Z",
+          "checked": "2026-12-14T12:04:49Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 1329
@@ -1255,7 +1255,7 @@
           "price": 599,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": "2026-12-11T07:01:21Z",
           "previous_price": 559
@@ -1271,7 +1271,7 @@
           "price": 699,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:36Z",
+          "checked": "2026-12-14T12:04:51Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1288,9 +1288,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/32337329?skuId=104105408",
@@ -1311,7 +1311,7 @@
           "price": 699,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:43Z",
+          "checked": "2026-12-14T12:04:56Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 664
@@ -1332,7 +1332,7 @@
           "price": 349,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1348,7 +1348,7 @@
           "price": 449,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:44Z",
+          "checked": "2026-12-14T12:04:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1369,9 +1369,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-12-02T11:01:23Z",
-          "previous_price": 499
+          "previous_price": 499,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/32183959?skuId=103629546",
@@ -1384,7 +1384,7 @@
           "price": 449,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:49Z",
+          "checked": "2026-12-14T12:05:03Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1400,7 +1400,7 @@
           "price": 499,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:51Z",
+          "checked": "2026-12-14T12:05:04Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1421,7 +1421,7 @@
           "price": 2799,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1437,7 +1437,7 @@
           "price": 2999,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:52Z",
+          "checked": "2026-12-14T12:05:06Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1454,9 +1454,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/loofah-sponges-and-brushes/urbanyog/urbanyog-auto-waterproof-electric-bath-brush/37619019/buy",
@@ -1477,7 +1477,7 @@
           "price": 2999,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-14T10:04:58Z",
+          "checked": "2026-12-14T12:05:13Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 2849
@@ -1498,7 +1498,7 @@
           "price": 399,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1514,7 +1514,7 @@
           "price": 499,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:00Z",
+          "checked": "2026-12-14T12:05:14Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1531,9 +1531,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         }
       }
     },
@@ -1551,7 +1551,7 @@
           "price": 399,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1567,7 +1567,7 @@
           "price": 449,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:07Z",
+          "checked": "2026-12-14T12:05:20Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1584,9 +1584,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/day-cream/urbanyog/urbanyog-criously-bright-vitamin-c--e-gel-moisturizer---60-ml/47323039/buy",
@@ -1603,7 +1603,7 @@
           "price": 397,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:12Z",
+          "checked": "2026-12-14T12:05:27Z",
           "error": null,
           "changed": "2026-12-07T08:01:20Z",
           "previous_price": 401
@@ -1628,7 +1628,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": "2026-12-11T06:01:21Z",
           "previous_price": 299
@@ -1676,7 +1676,7 @@
           "price": 298,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:13Z",
+          "checked": "2026-12-14T12:05:28Z",
           "error": null,
           "changed": "2026-12-10T06:47:34Z",
           "previous_price": 299
@@ -1693,9 +1693,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/day-cream/urbanyog/urbanyog-dew-it-right-hyaluronic-acid--probiotic-gel-moisturizer---60-ml/47323037/buy",
@@ -1712,7 +1712,7 @@
           "price": 282,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:20Z",
+          "checked": "2026-12-14T12:05:33Z",
           "error": null,
           "changed": "2026-12-07T08:01:20Z",
           "previous_price": 286
@@ -1733,7 +1733,7 @@
           "price": 359,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1749,7 +1749,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:22Z",
+          "checked": "2026-12-14T12:05:35Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1766,9 +1766,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/day-cream/urbanyog/urbanyog-retin-all-night-ceramide--retinol-gel-moisturizer---60-ml/47323038/buy",
@@ -1781,7 +1781,7 @@
           "price": 381,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:29Z",
+          "checked": "2026-12-14T12:05:41Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1802,7 +1802,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1826,7 +1826,7 @@
           "price": 347,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:30Z",
+          "checked": "2026-12-14T12:05:42Z",
           "error": null,
           "changed": "2026-12-14T10:01:20Z",
           "previous_price": 359
@@ -1843,9 +1843,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/sunscreen/urbanyog/urbanyog-one-in-a-melon-spf-50-pa-face-sunscreen-lotion---50-g/42056738/buy",
@@ -1858,7 +1858,7 @@
           "price": 349,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:36Z",
+          "checked": "2026-12-14T12:05:49Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1874,7 +1874,7 @@
           "price": 349,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:38Z",
+          "checked": "2026-12-14T12:05:51Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1895,7 +1895,7 @@
           "price": 329,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1911,7 +1911,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:39Z",
+          "checked": "2026-12-14T12:05:52Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1927,7 +1927,7 @@
           "price": 399,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:46Z",
+          "checked": "2026-12-14T12:05:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1943,7 +1943,7 @@
           "price": 399,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:48Z",
+          "checked": "2026-12-14T12:05:59Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1964,7 +1964,7 @@
           "price": 649,
           "mrp": 798,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1980,7 +1980,7 @@
           "price": 799,
           "mrp": 1399,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:49Z",
+          "checked": "2026-12-14T12:06:00Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2001,7 +2001,7 @@
           "price": 219,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2025,7 +2025,7 @@
           "price": 279,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:05:55Z",
+          "checked": "2026-12-14T12:06:06Z",
           "error": null,
           "changed": "2026-12-03T10:01:22Z",
           "previous_price": 255
@@ -2042,9 +2042,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/mask-and-peel/urbanyog/urbanyog-non-drying-invisible-facial-stickers-acne-pimple-patch---72-dots/18508266/buy",
@@ -2057,7 +2057,7 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:00Z",
+          "checked": "2026-12-14T12:06:13Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2078,7 +2078,7 @@
           "price": 179,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2110,7 +2110,7 @@
           "price": 199,
           "mrp": 250,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:01Z",
+          "checked": "2026-12-14T12:06:14Z",
           "error": null,
           "changed": "2026-12-10T11:01:24Z",
           "previous_price": 229
@@ -2127,9 +2127,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/mask-and-peel/urbanyog/urbanyog-nose-strips-to-treat-pores-with-bha-serum--green-apple---4-strips/18508268/buy",
@@ -2142,7 +2142,7 @@
           "price": 229,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:09Z",
+          "checked": "2026-12-14T12:06:20Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2163,7 +2163,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2179,7 +2179,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:10Z",
+          "checked": "2026-12-14T12:06:22Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2204,9 +2204,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-11-30T12:01:26Z",
-          "previous_price": 527
+          "previous_price": 527,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/shaving-and-hair-removal/urbanyog/urbanyog-hair-removal-cream-spray-with-aloe-vera-flavour---200ml/26810800/buy",
@@ -2227,7 +2227,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:15Z",
+          "checked": "2026-12-14T12:06:27Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 474
@@ -2243,7 +2243,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:17Z",
+          "checked": "2026-12-14T12:06:28Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2264,7 +2264,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2280,7 +2280,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:18Z",
+          "checked": "2026-12-14T12:06:30Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2305,9 +2305,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": "2026-11-30T12:01:26Z",
-          "previous_price": 527
+          "previous_price": 527,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/shaving-and-hair-removal/urbanyog/urbanyog-hair-removal-cream-spray-with-rose-extracts---200ml/26810802/buy",
@@ -2328,7 +2328,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:23Z",
+          "checked": "2026-12-14T12:06:37Z",
           "error": null,
           "changed": "2026-12-13T09:01:23Z",
           "previous_price": 474
@@ -2344,7 +2344,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:25Z",
+          "checked": "2026-12-14T12:06:38Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2360,7 +2360,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:27Z",
+          "checked": "2026-12-14T12:06:40Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2381,7 +2381,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2409,7 +2409,7 @@
           "price": 349,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:28Z",
+          "checked": "2026-12-14T12:06:42Z",
           "error": null,
           "changed": "2026-12-01T14:01:28Z",
           "previous_price": 307
@@ -2426,9 +2426,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-cream-and-lotion/urbanyog/urbanyog-blush-bloom-perfume-body-lotion---300-ml/45865823/buy",
@@ -2445,7 +2445,7 @@
           "price": 399,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:33Z",
+          "checked": "2026-12-14T12:06:49Z",
           "error": null,
           "changed": "2026-12-07T08:01:20Z",
           "previous_price": 382
@@ -2466,7 +2466,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2482,7 +2482,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:35Z",
+          "checked": "2026-12-14T12:06:50Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2499,9 +2499,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-cream-and-lotion/urbanyog/urbanyog-cherrish-the-blossoms-perfume-body-lotion---300-ml/45865820/buy",
@@ -2514,7 +2514,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:42Z",
+          "checked": "2026-12-14T12:06:55Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2535,7 +2535,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2551,7 +2551,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:43Z",
+          "checked": "2026-12-14T12:06:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2568,9 +2568,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/body-cream-and-lotion/urbanyog/urbanyog-vanilla-caramelt-perfume-body-lotion---deepmoisturisation-quick-absorbing---300-ml/45865822/buy",
@@ -2583,7 +2583,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:49Z",
+          "checked": "2026-12-14T12:07:03Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2604,7 +2604,7 @@
           "price": 139,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2620,7 +2620,7 @@
           "price": 149,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:51Z",
+          "checked": "2026-12-14T12:07:05Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2637,9 +2637,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/facial-wipes-and-tissues/urbanyog/urbanyog-one-in-a-melon-sunscreen-wipes---10pcs/46113181/buy",
@@ -2652,7 +2652,7 @@
           "price": 142,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:58Z",
+          "checked": "2026-12-14T12:07:10Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2673,7 +2673,7 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2705,7 +2705,7 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-14T10:06:59Z",
+          "checked": "2026-12-14T12:07:11Z",
           "error": null,
           "changed": "2026-12-10T11:01:24Z",
           "previous_price": 101
@@ -2722,9 +2722,9 @@
           "mrp": null,
           "in_stock": true,
           "checked": "2026-12-14T12:01:22Z",
-          "error": null,
           "changed": null,
-          "previous_price": null
+          "previous_price": null,
+          "error": "HTTP 429"
         },
         "myntra": {
           "url": "https://www.myntra.com/mask-and-peel/urbanyog/urbanyog-pimple-patches-with-1-salicylic-acid---12-dots/39524065/buy",
@@ -2737,7 +2737,7 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-14T10:07:04Z",
+          "checked": "2026-12-14T12:07:18Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2758,7 +2758,7 @@
           "price": 1399,
           "mrp": 1899,
           "in_stock": false,
-          "checked": "2026-12-14T12:01:22Z",
+          "checked": "2026-12-14T13:01:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2774,7 +2774,7 @@
           "price": 1599,
           "mrp": 1899,
           "in_stock": true,
-          "checked": "2026-12-14T10:07:06Z",
+          "checked": "2026-12-14T12:07:20Z",
           "error": null,
           "changed": null,
           "previous_price": null
