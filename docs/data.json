@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:00:54Z",
+  "updated": "2026-12-16T11:00:58Z",
   "platforms": {
     "website": "Urban Yog",
     "amazon": "Amazon",
@@ -28,7 +28,7 @@
           "price": 1399,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -144,7 +144,7 @@
           "price": 1599,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-08T13:01:23Z",
           "previous_price": 1500
@@ -220,7 +220,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -296,7 +296,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-01T13:01:23Z",
           "previous_price": 899
@@ -389,7 +389,7 @@
           "price": 849,
           "mrp": 1199,
           "in_stock": false,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -429,7 +429,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": false,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -490,7 +490,7 @@
           "price": 279,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -526,7 +526,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 329
@@ -579,7 +579,7 @@
           "price": 449,
           "mrp": 699,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -611,7 +611,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -632,7 +632,7 @@
           "price": 324,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -664,7 +664,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -717,7 +717,7 @@
           "price": 549,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -749,7 +749,7 @@
           "price": 649,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -778,7 +778,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-06T06:01:13Z",
           "previous_price": 789
@@ -846,7 +846,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-08T13:01:23Z",
           "previous_price": 1000
@@ -899,7 +899,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -951,7 +951,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -1012,7 +1012,7 @@
           "price": 699,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1044,7 +1044,7 @@
           "price": 799,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1093,7 +1093,7 @@
           "price": 249,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-08T06:01:20Z",
           "previous_price": 239
@@ -1129,7 +1129,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 279
@@ -1186,7 +1186,7 @@
           "price": 1299,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-11T07:01:21Z",
           "previous_price": 1289
@@ -1218,7 +1218,7 @@
           "price": 1399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1267,7 +1267,7 @@
           "price": 599,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-11T07:01:21Z",
           "previous_price": 559
@@ -1299,7 +1299,7 @@
           "price": 699,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1344,7 +1344,7 @@
           "price": 349,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1380,7 +1380,7 @@
           "price": 449,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 499
@@ -1433,7 +1433,7 @@
           "price": 2799,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1465,7 +1465,7 @@
           "price": 2999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1510,7 +1510,7 @@
           "price": 399,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1542,7 +1542,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1563,7 +1563,7 @@
           "price": 399,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1595,7 +1595,7 @@
           "price": 449,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1640,7 +1640,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-11T06:01:21Z",
           "previous_price": 299
@@ -1704,7 +1704,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1745,7 +1745,7 @@
           "price": 359,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1777,7 +1777,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1814,7 +1814,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1854,7 +1854,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1907,7 +1907,7 @@
           "price": 329,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1976,7 +1976,7 @@
           "price": 649,
           "mrp": 798,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2013,7 +2013,7 @@
           "price": 219,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2053,7 +2053,7 @@
           "price": 279,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2090,7 +2090,7 @@
           "price": 179,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2138,7 +2138,7 @@
           "price": 199,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2175,7 +2175,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2215,7 +2215,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -2276,7 +2276,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2316,7 +2316,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -2393,7 +2393,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2437,7 +2437,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2478,7 +2478,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2510,7 +2510,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2547,7 +2547,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2579,7 +2579,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2616,7 +2616,7 @@
           "price": 139,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2648,7 +2648,7 @@
           "price": 149,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2689,7 +2689,7 @@
           "price": 1,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": "2026-12-15T07:01:24Z",
           "previous_price": 99
@@ -2737,7 +2737,7 @@
           "price": 119,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2774,7 +2774,7 @@
           "price": 1399,
           "mrp": 1899,
           "in_stock": false,
-          "checked": "2026-12-16T10:00:54Z",
+          "checked": "2026-12-16T11:00:58Z",
           "error": null,
           "changed": null,
           "previous_price": null
