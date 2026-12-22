@@ -25,6 +25,12 @@ SHEET_ID = ENV["SHEET_ID"].to_s.strip.empty? ? "1YeBHfPhI035LQnUNbi8CJZpmsdHVoQd
 DATA_FILE = File.join(__dir__, "docs", "data.json")
 MAC_FILE = File.join(__dir__, "docs", "mac_prices.json")
 MAC_STALE_HOURS = 3 # older Mac readings are shown as out of date
+# Amazon on the Mac: stop after this many refusals in a row, wait, then try the
+# remaining links again (pauses in seconds), all within the time limit.
+AMAZON_REFUSALS = 3
+AMAZON_ROUNDS = [60, 120, 180].freeze
+AMAZON_TIME_LIMIT = 15 * 60
+REFUSED = /HTTP (429|5\d\d)|captcha|network error/i
 def env_list(name); ENV[name].to_s.downcase.split(/[,\s]+/).reject(&:empty?); end
 ONLY_PLATFORMS = env_list("ONLY_PLATFORMS")
 MAC_PLATFORMS = env_list("MAC_PLATFORMS")
@@ -417,26 +423,82 @@ cols = PLATFORMS.transform_values { |p| rows.headers.compact.find { |h| h =~ p[:
 
 # Mac mode: check only the listed platforms and save them for the main run.
 unless ONLY_PLATFORMS.empty?
+  started = Time.now
+  last_good = File.exist?(MAC_FILE) ? (JSON.parse(File.read(MAC_FILE))["listings"] || {}) : {}
   out = {}
+  read_link = lambda do |key, url|
+    t = Time.now.utc.iso8601
+    begin
+      # Amazon gets one try here; refused links are tried again, slowly, at the end.
+      r = key == "amazon" ? fetch_price_once(key, url) : fetch_price(key, url)
+      out[url] = { "price" => r[:price], "mrp" => r[:mrp], "in_stock" => r[:in_stock], "checked" => t, "error" => nil }
+      puts "#{key}: Rs #{r[:price]}  #{url}"
+    rescue StandardError => e
+      out[url] = { "checked" => t, "error" => e.message }
+      puts "#{key}: ERROR #{e.message}  #{url}"
+    end
+    out[url]["error"].to_s =~ REFUSED ? :refused : :done
+  end
+
+  waiting = []        # Amazon links still to be read
+  refused_in_row = 0
   rows.each do |row|
     PLATFORMS.each_key do |key|
       next unless ONLY_PLATFORMS.include?(key) && cols[key]
       url = clean_url(row[cols[key]], key)
-      next if url.nil? || out[url] || UNTRACKED.include?(key)
-      t = Time.now.utc.iso8601
-      begin
-        r = fetch_price(key, url)
-        out[url] = { "price" => r[:price], "mrp" => r[:mrp], "in_stock" => r[:in_stock], "checked" => t, "error" => nil }
-        puts "#{key}: Rs #{r[:price]}  #{url}"
-      rescue StandardError => e
-        out[url] = { "checked" => t, "error" => e.message }
-        puts "#{key}: ERROR #{e.message}  #{url}"
+      next if url.nil? || out[url] || waiting.include?(url) || UNTRACKED.include?(key)
+      if key == "amazon"
+        # Once Amazon starts refusing, leave the rest for later instead of pushing on.
+        if refused_in_row >= AMAZON_REFUSALS
+          waiting << url
+          next
+        end
+        if read_link.call(key, url) == :refused
+          waiting << url
+          refused_in_row += 1
+        else
+          refused_in_row = 0
+        end
+        sleep(3 + rand(3))
+      else
+        read_link.call(key, url)
+        sleep 1
       end
-      sleep(key == "amazon" ? 3 + rand(3) : 1)
     end
   end
+
+  AMAZON_ROUNDS.each do |pause|
+    break if waiting.empty? || Time.now - started + pause > AMAZON_TIME_LIMIT
+    puts "Amazon: #{waiting.size} links left, trying again in #{pause} seconds"
+    sleep pause
+    refused_in_row = 0
+    waiting.dup.each do |url|
+      break if refused_in_row >= AMAZON_REFUSALS || Time.now - started > AMAZON_TIME_LIMIT
+      waiting.delete(url)
+      if read_link.call("amazon", url) == :refused
+        waiting << url # to the back, so the next round starts with other links
+        refused_in_row += 1
+      else
+        refused_in_row = 0
+      end
+      sleep(8 + rand(5))
+    end
+  end
+
+  # Still refused: keep this Mac's last good price while it is recent enough to use.
+  kept = 0
+  waiting.each do |url|
+    g = last_good[url]
+    if g && g["price"] && g["error"].nil? && Time.now - Time.parse(g["checked"]) < MAC_STALE_HOURS * 3600
+      out[url] = g
+      kept += 1
+    else
+      out[url] ||= { "checked" => Time.now.utc.iso8601, "error" => "Amazon refused this check" }
+    end
+  end
+
   File.write(MAC_FILE, JSON.pretty_generate("updated" => Time.now.utc.iso8601, "listings" => out))
-  puts "Done: #{out.values.count { |v| v['error'].nil? }} of #{out.size} links read."
+  puts "Done: #{out.values.count { |v| v['error'].nil? } - kept} of #{out.size} links read, #{kept} Amazon prices kept from an earlier check."
   exit
 end
 
