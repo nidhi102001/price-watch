@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:00:53Z",
+  "updated": "2026-12-23T06:00:56Z",
   "platforms": {
     "website": "Urban Yog",
     "amazon": "Amazon",
@@ -28,7 +28,7 @@
           "price": 1399,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -80,7 +80,7 @@
           "price": 1599,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:37:44Z",
           "error": null,
           "changed": "2026-12-21T00:01:01Z",
           "previous_price": 1499
@@ -152,7 +152,7 @@
           "price": 1599,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:37:49Z",
           "error": null,
           "changed": "2026-12-08T13:01:23Z",
           "previous_price": 1500
@@ -176,10 +176,10 @@
           "price": 1599,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-22T12:01:53Z",
+          "checked": "2026-12-23T05:37:51Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 1519,
-          "error": "your Mac has not checked since 22 Dec, 05:31 PM (asleep or off?)"
+          "previous_price": 1519
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-7-in-1-female-body-trimmer/prid/777397",
@@ -192,10 +192,10 @@
           "price": 1999,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-22T12:01:55Z",
+          "checked": "2026-12-23T05:37:52Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:31 PM (asleep or off?)"
+          "previous_price": null
         },
         "instamart": {
           "url": "https://instamart.in/p/urban-yog-7-in-1-women-trimmer-100-min-runtime-ipx6-waterproof-4-heads-frost-blue-73E0W7GCMD",
@@ -224,7 +224,7 @@
           "price": 1499,
           "mrp": 1999,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:37:54Z",
           "error": null,
           "changed": "2026-12-17T20:00:49Z",
           "previous_price": 1999
@@ -245,7 +245,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -317,7 +317,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:37:55Z",
           "error": null,
           "changed": "2026-12-20T21:01:02Z",
           "previous_price": 899
@@ -337,7 +337,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:01Z",
           "error": null,
           "changed": "2026-12-01T13:01:23Z",
           "previous_price": 899
@@ -361,10 +361,10 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:06Z",
+          "checked": "2026-12-23T05:38:02Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 949,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": 949
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-rechargeable-womens-facial-trimmer-white/prid/727762",
@@ -377,10 +377,10 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:08Z",
+          "checked": "2026-12-23T05:38:04Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": null
         },
         "instamart": {
           "url": "https://instamart.in/p/urban-yog-electric-facial-hair-remover-for-women-painless-rechargeable-portable-6OZGMJZ07S",
@@ -417,7 +417,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": false,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:05Z",
           "error": null,
           "changed": "2026-12-17T20:00:49Z",
           "previous_price": 1499
@@ -438,7 +438,7 @@
           "price": 849,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -462,7 +462,7 @@
           "price": 999,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:07Z",
           "error": null,
           "changed": "2026-12-08T08:01:17Z",
           "previous_price": 949
@@ -478,7 +478,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": false,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:14Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -506,10 +506,10 @@
           "price": 1199,
           "mrp": 1199,
           "in_stock": false,
-          "checked": "2026-12-22T12:02:18Z",
+          "checked": "2026-12-23T05:38:16Z",
+          "error": null,
           "changed": "2026-12-17T06:00:53Z",
-          "previous_price": 999,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": 999
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-mini-trimmer-epilator-for-women/prid/777294",
@@ -522,10 +522,10 @@
           "price": 1199,
           "mrp": 1199,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:20Z",
+          "checked": "2026-12-23T05:38:18Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -543,7 +543,7 @@
           "price": 279,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -559,7 +559,7 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:19Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -579,7 +579,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:25Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 329
@@ -595,10 +595,10 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:28Z",
+          "checked": "2026-12-23T05:38:27Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-liposoluble-facial-wax-strips/prid/664160",
@@ -611,10 +611,10 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:30Z",
+          "checked": "2026-12-23T05:38:29Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -632,7 +632,7 @@
           "price": 449,
           "mrp": 699,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -648,7 +648,7 @@
           "price": 499,
           "mrp": 698,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:30Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -664,7 +664,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:36Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -685,7 +685,7 @@
           "price": 324,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -701,7 +701,7 @@
           "price": 347,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:38Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -717,7 +717,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:43Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -733,10 +733,10 @@
           "price": 379,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:50Z",
+          "checked": "2026-12-23T05:38:45Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-brazilian-face-hair-removal-wax/prid/662261",
@@ -753,10 +753,10 @@
           "price": 349,
           "mrp": 450,
           "in_stock": true,
-          "checked": "2026-12-22T12:02:51Z",
+          "checked": "2026-12-23T05:38:47Z",
+          "error": null,
           "changed": "2026-12-18T12:00:59Z",
-          "previous_price": 379,
-          "error": "your Mac has not checked since 22 Dec, 05:32 PM (asleep or off?)"
+          "previous_price": 379
         }
       }
     },
@@ -774,7 +774,7 @@
           "price": 549,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -790,7 +790,7 @@
           "price": 649,
           "mrp": 900,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:48Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -806,7 +806,7 @@
           "price": 649,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:54Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -835,7 +835,7 @@
           "price": 849,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": "2026-12-06T06:01:13Z",
           "previous_price": 789
@@ -863,7 +863,7 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:38:56Z",
           "error": null,
           "changed": "2026-12-16T03:00:54Z",
           "previous_price": 899
@@ -903,7 +903,7 @@
           "price": 999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:03Z",
           "error": null,
           "changed": "2026-12-08T13:01:23Z",
           "previous_price": 1000
@@ -919,10 +919,10 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:08Z",
+          "checked": "2026-12-23T05:39:04Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-callus-remover/prid/668912",
@@ -935,10 +935,10 @@
           "price": 999,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:09Z",
+          "checked": "2026-12-23T05:39:06Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -956,7 +956,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -984,7 +984,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:07Z",
           "error": null,
           "changed": "2026-12-15T08:01:19Z",
           "previous_price": 421
@@ -1008,7 +1008,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:13Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -1032,10 +1032,10 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:18Z",
+          "checked": "2026-12-23T05:39:15Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 474,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": 474
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-cream-hair-removal-spray/prid/518694",
@@ -1048,10 +1048,10 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:20Z",
+          "checked": "2026-12-23T05:39:17Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -1069,7 +1069,7 @@
           "price": 699,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1085,7 +1085,7 @@
           "price": 799,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:18Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1101,7 +1101,7 @@
           "price": 799,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:24Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1125,10 +1125,10 @@
           "price": 799,
           "mrp": 1700,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:28Z",
+          "checked": "2026-12-23T05:39:26Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 759,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": 759
         }
       }
     },
@@ -1150,7 +1150,7 @@
           "price": 249,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": "2026-12-08T06:01:20Z",
           "previous_price": 239
@@ -1166,7 +1166,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:27Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1186,7 +1186,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:34Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 279
@@ -1202,10 +1202,10 @@
           "price": 279,
           "mrp": 299,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:37Z",
+          "checked": "2026-12-23T05:39:36Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-berry-smooth-wax-strips/prid/790102",
@@ -1218,10 +1218,10 @@
           "price": 299,
           "mrp": 299,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:38Z",
+          "checked": "2026-12-23T05:39:37Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -1243,7 +1243,7 @@
           "price": 1299,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": "2026-12-11T07:01:21Z",
           "previous_price": 1289
@@ -1259,7 +1259,7 @@
           "price": 1399,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:38Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1275,7 +1275,7 @@
           "price": 1399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:43Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1299,10 +1299,10 @@
           "price": 1399,
           "mrp": 1499,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:47Z",
+          "checked": "2026-12-23T05:39:45Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 1329,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": 1329
         }
       }
     },
@@ -1324,7 +1324,7 @@
           "price": 599,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": "2026-12-11T07:01:21Z",
           "previous_price": 559
@@ -1340,7 +1340,7 @@
           "price": 699,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:46Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1356,7 +1356,7 @@
           "price": 699,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:52Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1380,10 +1380,10 @@
           "price": 699,
           "mrp": 899,
           "in_stock": true,
-          "checked": "2026-12-22T12:03:55Z",
+          "checked": "2026-12-23T05:39:53Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 664,
-          "error": "your Mac has not checked since 22 Dec, 05:33 PM (asleep or off?)"
+          "previous_price": 664
         }
       }
     },
@@ -1401,7 +1401,7 @@
           "price": 349,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1417,7 +1417,7 @@
           "price": 449,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:39:55Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1437,7 +1437,7 @@
           "price": 449,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:00Z",
           "error": null,
           "changed": "2026-12-02T11:01:23Z",
           "previous_price": 499
@@ -1453,10 +1453,10 @@
           "price": 449,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:05Z",
+          "checked": "2026-12-23T05:40:01Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-body-bikini-stripless-brazilian-hair-removal-wax/prid/664128",
@@ -1469,10 +1469,10 @@
           "price": 499,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:07Z",
+          "checked": "2026-12-23T05:40:03Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -1490,7 +1490,7 @@
           "price": 2799,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1506,7 +1506,7 @@
           "price": 2999,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:04Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1522,7 +1522,7 @@
           "price": 2999,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:11Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1546,10 +1546,10 @@
           "price": 2999,
           "mrp": 3499,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:16Z",
+          "checked": "2026-12-23T05:40:12Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 2849,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": 2849
         }
       }
     },
@@ -1567,7 +1567,7 @@
           "price": 399,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1583,7 +1583,7 @@
           "price": 499,
           "mrp": 549,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:14Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1599,7 +1599,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:21Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1620,7 +1620,7 @@
           "price": 399,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1636,7 +1636,7 @@
           "price": 449,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1652,7 +1652,7 @@
           "price": 449,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:28Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1672,10 +1672,10 @@
           "price": 397,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:30Z",
+          "checked": "2026-12-23T05:40:29Z",
+          "error": null,
           "changed": "2026-12-07T08:01:20Z",
-          "previous_price": 401,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": 401
         }
       }
     },
@@ -1697,7 +1697,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": "2026-12-11T06:01:21Z",
           "previous_price": 299
@@ -1745,7 +1745,7 @@
           "price": 298,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:31Z",
           "error": null,
           "changed": "2026-12-10T06:47:34Z",
           "previous_price": 299
@@ -1761,7 +1761,7 @@
           "price": 299,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:36Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1781,10 +1781,10 @@
           "price": 282,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:38Z",
+          "checked": "2026-12-23T05:40:37Z",
+          "error": null,
           "changed": "2026-12-07T08:01:20Z",
-          "previous_price": 286,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": 286
         }
       }
     },
@@ -1802,7 +1802,7 @@
           "price": 359,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1818,7 +1818,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:39Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1833,8 +1833,8 @@
           ],
           "price": 399,
           "mrp": null,
-          "in_stock": false,
-          "checked": "2026-12-23T05:00:53Z",
+          "in_stock": true,
+          "checked": "2026-12-23T05:40:44Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1850,10 +1850,10 @@
           "price": 381,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:48Z",
+          "checked": "2026-12-23T05:40:46Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -1871,7 +1871,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1895,7 +1895,7 @@
           "price": 347,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:47Z",
           "error": null,
           "changed": "2026-12-14T10:01:20Z",
           "previous_price": 359
@@ -1911,7 +1911,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:53Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1927,10 +1927,10 @@
           "price": 349,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-22T12:04:59Z",
+          "checked": "2026-12-23T05:40:55Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:34 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-one-in-melon-sunscreen-spf-50-pa/prid/788040",
@@ -1943,10 +1943,10 @@
           "price": 349,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:00Z",
+          "checked": "2026-12-23T05:40:56Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -1964,7 +1964,7 @@
           "price": 329,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1980,7 +1980,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:40:57Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -1996,10 +1996,10 @@
           "price": 399,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:07Z",
+          "checked": "2026-12-23T05:41:04Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-hair-removal-spray/prid/577579",
@@ -2012,10 +2012,10 @@
           "price": 399,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:08Z",
+          "checked": "2026-12-23T05:41:05Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2033,7 +2033,7 @@
           "price": 649,
           "mrp": 798,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2049,7 +2049,7 @@
           "price": 799,
           "mrp": 1399,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:07Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2070,7 +2070,7 @@
           "price": 219,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2094,7 +2094,7 @@
           "price": 279,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:12Z",
           "error": null,
           "changed": "2026-12-03T10:01:22Z",
           "previous_price": 255
@@ -2110,7 +2110,7 @@
           "price": 279,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:19Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2126,10 +2126,10 @@
           "price": 299,
           "mrp": 349,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:24Z",
+          "checked": "2026-12-23T05:41:21Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2147,7 +2147,7 @@
           "price": 179,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2179,7 +2179,7 @@
           "price": 199,
           "mrp": 250,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:22Z",
           "error": null,
           "changed": "2026-12-10T11:01:24Z",
           "previous_price": 229
@@ -2195,7 +2195,7 @@
           "price": 199,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:28Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2211,10 +2211,10 @@
           "price": 229,
           "mrp": 249,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:32Z",
+          "checked": "2026-12-23T05:41:30Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2232,7 +2232,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2248,7 +2248,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:31Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2272,7 +2272,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:37Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -2296,10 +2296,10 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:42Z",
+          "checked": "2026-12-23T05:41:39Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 474,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": 474
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-hair-removal-spray-with-aloe-vera-extracts/prid/664142",
@@ -2312,10 +2312,10 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:44Z",
+          "checked": "2026-12-23T05:41:40Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2333,7 +2333,7 @@
           "price": 449,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2349,7 +2349,7 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:42Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2373,7 +2373,7 @@
           "price": 499,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:49Z",
           "error": null,
           "changed": "2026-11-30T12:01:26Z",
           "previous_price": 527
@@ -2397,10 +2397,10 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:52Z",
+          "checked": "2026-12-23T05:41:51Z",
+          "error": null,
           "changed": "2026-12-13T09:01:23Z",
-          "previous_price": 474,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": 474
         },
         "blinkit": {
           "url": "https://blinkit.com/prn/urban-yog-hair-removal-spray-with-rose-extracts/prid/664154",
@@ -2413,10 +2413,10 @@
           "price": 499,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-22T12:05:54Z",
+          "checked": "2026-12-23T05:41:52Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:35 PM (asleep or off?)"
+          "previous_price": null
         },
         "instamart": {
           "url": "https://instamart.in/p/urban-yog-hair-removal-cream-spray-rose-SOL2BAQ8RP",
@@ -2477,7 +2477,7 @@
           "price": 850,
           "mrp": 850,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:54Z",
           "error": null,
           "changed": "2026-12-21T18:52:23Z",
           "previous_price": 574
@@ -2498,7 +2498,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2530,7 +2530,7 @@
           "price": 336,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:41:55Z",
           "error": null,
           "changed": "2026-12-23T01:00:57Z",
           "previous_price": 349
@@ -2546,7 +2546,7 @@
           "price": 349,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:00Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2566,10 +2566,10 @@
           "price": 399,
           "mrp": 399,
           "in_stock": true,
-          "checked": "2026-12-22T12:06:04Z",
+          "checked": "2026-12-23T05:42:02Z",
+          "error": null,
           "changed": "2026-12-07T08:01:20Z",
-          "previous_price": 382,
-          "error": "your Mac has not checked since 22 Dec, 05:36 PM (asleep or off?)"
+          "previous_price": 382
         }
       }
     },
@@ -2587,7 +2587,7 @@
           "price": 349,
           "mrp": 499,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2603,7 +2603,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:04Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2619,7 +2619,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:11Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2635,10 +2635,10 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-22T12:06:12Z",
+          "checked": "2026-12-23T05:42:13Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:36 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2656,7 +2656,7 @@
           "price": 349,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2672,7 +2672,7 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:14Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2688,7 +2688,7 @@
           "price": 399,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:19Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2704,10 +2704,10 @@
           "price": 399,
           "mrp": 449,
           "in_stock": true,
-          "checked": "2026-12-22T12:06:20Z",
+          "checked": "2026-12-23T05:42:21Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:36 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2725,7 +2725,7 @@
           "price": 139,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2741,7 +2741,7 @@
           "price": 149,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:23Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2757,7 +2757,7 @@
           "price": 149,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:30Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2773,10 +2773,10 @@
           "price": 142,
           "mrp": 149,
           "in_stock": true,
-          "checked": "2026-12-22T12:06:28Z",
+          "checked": "2026-12-23T05:42:32Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:36 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2798,7 +2798,7 @@
           "price": 1,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": "2026-12-15T07:01:24Z",
           "previous_price": 99
@@ -2830,7 +2830,7 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:33Z",
           "error": null,
           "changed": "2026-12-10T11:01:24Z",
           "previous_price": 101
@@ -2846,7 +2846,7 @@
           "price": 119,
           "mrp": null,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:40Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2862,10 +2862,10 @@
           "price": 99,
           "mrp": 120,
           "in_stock": true,
-          "checked": "2026-12-22T12:06:38Z",
+          "checked": "2026-12-23T05:42:42Z",
+          "error": null,
           "changed": null,
-          "previous_price": null,
-          "error": "your Mac has not checked since 22 Dec, 05:36 PM (asleep or off?)"
+          "previous_price": null
         }
       }
     },
@@ -2883,7 +2883,7 @@
           "price": 1399,
           "mrp": 1899,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T06:00:56Z",
           "error": null,
           "changed": null,
           "previous_price": null
@@ -2899,7 +2899,7 @@
           "price": 1599,
           "mrp": 1899,
           "in_stock": true,
-          "checked": "2026-12-23T05:00:53Z",
+          "checked": "2026-12-23T05:42:44Z",
           "error": null,
           "changed": null,
           "previous_price": null
